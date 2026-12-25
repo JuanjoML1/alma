@@ -2,29 +2,88 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Cantiga</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Cantiga",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 115
+    },
+    "origen": [
+        {
+            "autor": "ALMA ARA",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/musicos.css" rel="stylesheet" />
+        <link href="../../css/modo-letra.css" rel="stylesheet" />
+        <script src="../../js/modo_letra.js"></script>
     </head>
 
     <body>
         <div class="cancion-header">
-            <h1 class="titulo">Cantiga</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>115 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma_jml/cantiga.html'">JML</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
+                <button onclick="bajarTono()">−</button>
+                <button onclick="subirTono()">+</button>
+                <button onclick="resetTono()">Reset</button>
+                <button onclick="toggleCifrado()">Do → C</button>
             </div>
         </div>
+        <section class="hoja" data-musico="juanjo">
+            <div class="hoja-columnas">
+                <div class="estructura">
+   1 y 2: <span class="bat-1">(P: 8+8 + 8+8)</span>
+3, 4 y 5: <span class="bat-2">(R1: 8+8 + 8+8)</span>
+</div>
+                <div class="notas">
+5:
+- Pandereta
+- Pandereta
+- Caja militar
+(puente)
+- Caja militar (letra)
+- Caja militar (dulzaina)
+</div>
+            </div>
+            <ul class="lista">
+                <li><a href="../alma/edicto_xxi.html?musico=juanjo">Edicto XXI</a></li>
+            </ul>
+            <div class="ritmos ritmos--cortos">
+                <div class="ritmo-item bat-1">
+                    <span class="nombre-ritmo">P</span><img class="ritmo-img" src="../bat/ladymadrid_intro.svg">
+                </div>
+            </div>
+            <div class="ritmos ritmos--largos">
+                <div class="ritmo-item bat-2">
+                    <span class="nombre-ritmo">R1</span><img class="ritmo-img" src="../bat/cantiga_r1.svg">
+                </div>
+            </div>
+        </section>
         <pre>
 Más allá del tiempo y la noche,
 Tenue luz, quebrada voz,
@@ -33,15 +92,41 @@ Pan y sangre de un pueblo sin señor.
 
 Vuelve a amar, levanta tu rostro,
 Y enseña el orgullo  de la verdad.
-Yesca y mar, fogones y velas  
-Fueros y voces que apagan sin cesar. 
+Yesca y mar, fogones y velas
+Fueros y voces que apagan sin cesar.
 
-Rem- Do-Sol  (Do-MI-MI7)  Sol#m- Fa#-Do#  
-(punteo: Labsus4 Sol#-Do#Re#)  ¿
+Rem- Do-Sol  (Do-Mi-Mi7)  Sol#m- Fa#-Do#
+<span class="musicos">(punteo: Labsus4 Sol#-Do#Re#)  ¿</span>
 </pre>
-
+        <div class="youtube" data-md-list="enlaces.youtube">
+            <a aria-label="Escuchar esta canción" class="youtube-button" data-md="tipo" data-md-href="url" target="_blank" title="Escuchar esta canción">
+            </a>
+        </div>
+        <table class="cancion-info">
+            <tbody data-md-list="origen">
+                <tr>
+                    <th>Autor</th>
+                    <td data-md="autor"></td>
+                </tr>
+                <tr>
+                    <th>Álbum</th>
+                    <td data-md="album"></td>
+                </tr>
+                <tr>
+                    <th>Nº</th>
+                    <td data-md="num"></td>
+                </tr>
+                <tr>
+                    <th>Año</th>
+                    <td data-md="año"></td>
+                </tr>
+            </tbody>
+        </table>
     </body>
+    <script src="../../js/acordes.js"></script>
+    <script src="../../js/musicos.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
-
+    <script src="../../js/metadata.js"></script>
+    <script src="../../js/alma.js"></script>
 </html>

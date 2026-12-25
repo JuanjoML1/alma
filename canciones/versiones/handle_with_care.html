@@ -2,110 +2,217 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Handle with care</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Handle with care",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 125
+    },
+    "origen": [
+        {
+            "autor": "Traveling Wilburys",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/musicos.css" rel="stylesheet" />
+        <link href="../../css/modo-letra.css" rel="stylesheet" />
+        <script src="../../js/modo_letra.js"></script>
     </head>
 
     <body>
         <div class="cancion-header">
-            <h1 class="titulo">Handle with care</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>125 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../versiones_jml/handle_with_care.html'">JML</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
+                <button onclick="bajarTono()">−</button>
+                <button onclick="subirTono()">+</button>
+                <button onclick="resetTono()">Reset</button>
+                <button onclick="toggleCifrado()">Do → C</button>
             </div>
         </div>
+        <section class="hoja" data-musico="juanjo">
+            <div class="hoja-columnas">
+                <div class="estructura">
+     Intro: <span class="bat-1">(R1: )</span>
+
+   Estrofa: <span class="bat-1">(R1: )</span><span class="bat-3">(Br: 1)</span>
+            <span class="bat-1">(R1: )</span>
+Estribillo: <span class="bat-2">(R1-r: )</span><span class="bat-1">(R1: )</span>
+   Estrofa: <span class="bat-1">(R1: )</span><span class="bat-3">(Br: 1)</span>
+
+      Solo: <span class="bat-1">(R1: )</span>
+
+   Estrofa: <span class="bat-1">(R1: )</span>
+Estribillo: <span class="bat-2">(R1-r: )</span><span class="bat-1">(R1: )</span>
+   Estrofa: <span class="bat-1">(R1: )</span><span class="bat-3">(Br: 1)</span>
+
+      Solo: <span class="bat-1">(R1: )</span><span class="bat-3">(Br: )</span>
+            <span class="bat-1">(R1: )</span><span class="bat-3">(Br: )</span>
+</div>
+                <div class="notas">
+
+</div>
+            </div>
+            <div class="ritmos ritmos--cortos">
+                <div class="ritmo-item bat-1">
+                    <span class="nombre-ritmo">R1</span><img class="ritmo-img" src="../bat/hastasiempre_r1.svg">
+                </div>
+                <div class="ritmo-item bat-2">
+                    <span class="nombre-ritmo">R1-r</span><img class="ritmo-img" src="../bat/hastasiempre_r1r.svg">
+                </div>
+                <div class="ritmo-item bat-3">
+                    <span class="nombre-ritmo">Intro</span><img class="ritmo-img" src="../bat/handle_br.svg">
+                </div>
+            </div>
+            <ul class="lista">
+                <li><a href="../versiones/lady_madrid.html?musico=juanjo">Lady Madrid</a></li>
+            </ul>
+        </section>
         <pre>
 <span class="solo">
-D C G  2x
+<span class="nota juanjo">Intro: <span class="bat-1">(R1: )</span></span>
+<span class="musicos">D C G  2x</span>
 </span>
+<span class="nota juanjo"><span class="bat-1">(R1: )</span></span>
 D         C      G         D
-Been beat up and battered 'round,
+<span class="bat-1">Been beat up and battered 'round,</span>
           C            G         D
-been sent up, and I've been shot down
+<span class="bat-1">been sent up, and I've been shot down</span>
 C                          G         Em
-You're the best thing that I've ever found;
+<span class="bat-1">You're the best thing that I've ever found;</span>
+<span class="nota juanjo">               <span class="bat-3">(Br: 1)</span></span>
 C      D       G
-handle me with care
+<span class="bat-1">handle me with</span> <span class="bat-3">care</span>
 
 D     C     G      D
-Reputations changeable,
+<span class="bat-1">Reputations changeable,</span>
     C      G     D
-situations tolerable
+<span class="bat-1">situations tolerable</span>
 C                 G   Em
-But baby, you're adorable;
-C              D       
-handle me with care
+<span class="bat-1">But baby, you're adorable;</span>
+C              D
+<span class="bat-1">handle me with care</span>
 <span class="puente">
+<span class="nota juanjo"><span class="bat-2">(R1-r: )</span></span>
 G      B7       C     D
-I'm so tired of being lonely,
+<span class="bat-2">I'm so tired of being lonely,</span>
 G       B7        C       D
-I still have some love to give
+<span class="bat-2">I still have some love to give</span>
 G         B7      C        D      G
-Won't you show me that you really care
+<span class="bat-2">Won't you show me that you really care</span>
 </span><span class="estribillo">
+<span class="nota juanjo"><span class="bat-1">(R1: )</span></span>
      C                        G
-Everybody's, got somebody, to lean on
+<span class="bat-1">Everybody's, got somebody, to lean on</span>
          C                       D
-Put your body, next to mine, and dream on
+<span class="bat-1">Put your body, next to mine, and dream on</span>
 </span>
+<span class="nota juanjo"><span class="bat-1">(R1: )</span></span>
 D                C        G         D
-I've been fobbed off, and I've been fooled,
+<span class="bat-1">I've been fobbed off, and I've been fooled,</span>
           C          G   D
-I've been robbed and ridiculed
+<span class="bat-1">I've been robbed and ridiculed</span>
 C                   G         Em
-In day care centers and night schools;
+<span class="bat-1">In day care centers and night schools;</span>
+<span class="nota juanjo">               <span class="bat-3">(Br: 1)</span></span>
 C      D       G
-handle me with care
+<span class="bat-1">handle me with</span> <span class="bat-3">care</span>
 <span class="solo">
-(Guitar Solo)
+<span class="nota juanjo">Solo: <span class="bat-1">(R1: )</span></span>
+<span class="musicos">(Guitar Solo)</span>
 </span>
+<span class="nota juanjo"><span class="bat-1">(R1: )</span></span>
 D             C         G     D
-Been stuck in airports, terrorized,
+<span class="bat-1">Been stuck in airports, terrorized,</span>
         C         G    D
-sent to meetings, hypnotized
+<span class="bat-1">sent to meetings, hypnotized</span>
 C            G        Em
-Overexposed, commercialized;
-C              D       
-handle me with care
+<span class="bat-1">Overexposed, commercialized;</span>
+C              D
+<span class="bat-1">handle me with care</span>
 <span class="puente">
+<span class="nota juanjo"><span class="bat-2">(R1-r: )</span></span>
 G      B7       C     D
-I'm so tired of being lonely,
+<span class="bat-2">I'm so tired of being lonely,</span>
 G       B7        C       D
-I still have some love to give
+<span class="bat-2">I still have some love to give</span>
 G         B7      C        D      G
-Won't you show me that you really care
+<span class="bat-2">Won't you show me that you really care</span>
 </span><span class="estribillo">
+<span class="nota juanjo"><span class="bat-1">(R1: )</span></span>
      C                        G
-Everybody's, got somebody, to lean on
+<span class="bat-1">Everybody's, got somebody, to lean on</span>
          C                       D
-Put your body, next to mine, and dream on
+<span class="bat-1">Put your body, next to mine, and dream on</span>
 </span>
+<span class="nota juanjo"><span class="bat-1">(R1: )</span></span>
             C         G      D
-I've been uptight and made a mess,
+<span class="bat-1">I've been uptight and made a mess,</span>
          C             G       Em
-but I'll clean it up myself, I guess
+<span class="bat-1">but I'll clean it up myself, I guess</span>
 C             G           Em
-Oh, the sweet smell of success;
+<span class="bat-1">Oh, the sweet smell of success;</span>
 C      D       G
-handle me with care
+<span class="bat-1">handle me with care</span>
 <span class="solo">
-(Guitar Solo)
+<span class="musicos">(Guitar Solo)</span>
+<span class="nota juanjo"><span class="bat-1">(R1: )</span><span class="bat-3">(Br: )</span></span>
+<span class="nota juanjo">Solo: <span class="bat-1">(R1: )</span><span class="bat-3">(Br: )</span></span>
 </span>
 </pre>
-
+        <div class="youtube" data-md-list="enlaces.youtube">
+            <a aria-label="Escuchar esta canción" class="youtube-button" data-md="tipo" data-md-href="url" target="_blank" title="Escuchar esta canción">
+            </a>
+        </div>
+        <table class="cancion-info">
+            <tbody data-md-list="origen">
+                <tr>
+                    <th>Autor</th>
+                    <td data-md="autor"></td>
+                </tr>
+                <tr>
+                    <th>Álbum</th>
+                    <td data-md="album"></td>
+                </tr>
+                <tr>
+                    <th>Nº</th>
+                    <td data-md="num"></td>
+                </tr>
+                <tr>
+                    <th>Año</th>
+                    <td data-md="año"></td>
+                </tr>
+            </tbody>
+        </table>
     </body>
+    <script src="../../js/acordes.js"></script>
+    <script src="../../js/musicos.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
-
+    <script src="../../js/metadata.js"></script>
+    <script src="../../js/alma.js"></script>
 </html>

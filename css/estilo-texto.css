@@ -1,70 +1,99 @@
+/* =====================================================
+   estilo-texto.css
+   Tipografía, listas del índice y texto de las canciones.
+   Común a los dos cancioneros.
+   ===================================================== */
+
 html {
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
 }
 
 body {
+    box-sizing: border-box;
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 20px;
     font-family: Arial, sans-serif;
     font-size: 16px;
-    max-width: 800px;
-    margin: auto;
-    padding: 20px;
 }
 
+/* -----------------------------------------------------
+   Listas de canciones del índice
+   ----------------------------------------------------- */
 .lista {
     list-style: none;
-    /* elimina los bullets */
     padding: 0;
-    /* quita padding por defecto del <ul> */
     margin: 0;
-    /* quita margen por defecto del <ul> */
 }
 
 .lista a {
     display: block;
-    /* Hace que cada enlace ocupe toda la línea, clic fácil en móvil */
-    text-align: center;
-    /* Centra el texto */
-    padding: 0.2em 1em;
-    /* Espacio interno: 0.2em arriba/abajo, 1em izquierda/derecha */
+    padding: 0.5em 1em;
     margin: 0.2em 0;
-    /* Separación entre enlaces: 0.2em arriba y abajo */
-    background-color: var(--bg-listas);
-    /* Color de fondo gris claro */
+    text-align: center;
     text-decoration: none;
-    /* Quita el subrayado del enlace */
-    color: var(--texto);
-    /* Color del texto gris oscuro */
     border-radius: 4px;
-    /* Esquinas ligeramente redondeadas */
-    transition: background 0.2s;
-    /* Transición suave de 0.2s al cambiar el fondo (hover) */
 }
 
-.lista_jml a {
-    padding: 1em 1em;
+/* -----------------------------------------------------
+   Cabecera de la canción
+   ----------------------------------------------------- */
+.cancion-header .numeros {
+    min-width: 80px;
+    font-size: clamp(0.75rem, 1.5vw, 1.5rem);
+    text-align: left;
 }
 
-
-.lista a:hover {
-    background-color: var(--hover-lista);
-    /* Cambia el fondo al pasar el cursor */
+.cancion-header .titulo {
+    flex: 1;
+    margin: 0;
+    text-align: center;
+    font-size: clamp(1.2rem, 4vw, 2.5rem);
 }
 
-.bateria-grid {
-    display: grid;
-    grid-template-columns: 3fr 2fr;
-    width: 100%;
-    justify-items: center;
+.cancion-header .tono {
+    flex: 1 0 100%;
+    margin-top: 4px;
+    text-align: center;
+    font-size: clamp(0.85rem, 1.8vw, 1.75rem);
 }
 
+/* -----------------------------------------------------
+   Texto de la canción (<pre>)
+   ----------------------------------------------------- */
+/* El tamaño de letra lo calcula transponer.js para que la línea más
+   larga quepa justo en el ancho disponible (sin barra de desplazamiento):
+   poco texto por línea → letra grande; líneas largas → letra pequeña.
+   Este valor solo se ve un instante, o si no hay JavaScript. */
 pre {
-    font-size: 16px;
-    line-height: 1.2;
-    width: auto;
+    box-sizing: border-box;
+    width: fit-content;
     max-width: 100%;
     margin: 0 auto;
-    box-sizing: border-box;
+    font-size: 1rem;
+    line-height: 1.2;
+    white-space: pre;
+    overflow: visible;
+}
+
+/* Si ni con la letra mínima cabe, la línea baja a la siguiente
+   (mejor que tener que desplazarse de lado mientras se toca) */
+pre.pre-partir {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* Canciones: se aprovecha todo el ancho de la pantalla
+   (transponer.js pone esta clase en <body>) */
+body.pagina-cancion {
+    max-width: none;
+    padding: 16px 2vw;
+}
+
+pre.original {
+    font-style: italic;
+    color: var(--texto);
 }
 
 pre .estribillo {
@@ -78,14 +107,12 @@ pre .puente {
 }
 
 pre .solo {
-    font-weight: bold;
     color: var(--solo);
 }
 
 pre .gr {
     color: var(--acorde-gr);
-    text-decoration: underline;
-    text-decoration-style: double;
+    text-decoration: underline double;
 }
 
 pre .ag {
@@ -93,28 +120,37 @@ pre .ag {
     text-decoration: overline;
 }
 
-pre .letra {
-    font-style: italic;
-    color: var(--letra);
+/* PC y tablet en horizontal: la canción en dos columnas */
+@media (min-width: 769px) {
+    pre {
+        column-count: 2;
+        column-gap: 3vw;
+        column-fill: balance;
+    }
 }
 
-.cancion-header .numeros {
-    min-width: 80px;
+/* -----------------------------------------------------
+   Ficha de la canción (autor, álbum, números…)
+   ----------------------------------------------------- */
+.cancion-info {
+    width: auto;
+    max-width: 600px;
+    margin: 2em auto 1em;
+    border-collapse: collapse;
     font-size: 1rem;
-    text-align: left;
 }
 
-.cancion-header .titulo {
-    flex: 1;
-    text-align: center;
-    margin: 0;
-    font-size: 1.8rem;
+.cancion-info th,
+.cancion-info td {
+    padding: 0.4em 0.7em;
 }
 
-.cancion-header .tono {
-    flex: 1 0 100%;
-    min-width: 80px;
-    text-align: center;
-    font-size: 1.3rem;
-    margin-top: 4px;
+.cancion-info th {
+    font-weight: bold;
+    text-align: right;
+    border-right: 1px solid var(--estribillo);
+}
+
+.cancion-info .inicio-edicion {
+    border-top: 1px solid var(--estribillo);
 }

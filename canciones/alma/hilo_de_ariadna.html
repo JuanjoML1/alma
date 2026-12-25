@@ -2,93 +2,242 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>El hilo de Ariadna</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "El hilo de Ariadna",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 140
+    },
+    "origen": [
+        {
+            "autor": "ALMA ARA",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/musicos.css" rel="stylesheet" />
+        <link href="../../css/modo-letra.css" rel="stylesheet" />
+        <script src="../../js/modo_letra.js"></script>
     </head>
 
     <body>
         <div class="cancion-header">
-            <h1 class="titulo">El hilo de Ariadna</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>140 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma_jml/hilo_de_ariadna.html'">JML</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
+                <button onclick="bajarTono()">−</button>
+                <button onclick="subirTono()">+</button>
+                <button onclick="resetTono()">Reset</button>
+                <button onclick="toggleCifrado()">Do → C</button>
             </div>
         </div>
-        <pre>
-(Sim->La)
-En sueños lanzas tus lanzas.
-Vives de alianzas.
-Preparas bien para esta noche tu venganza.
-Verás de lo que soy capaz.
+        <section class="hoja" data-musico="juanjo">
+            <div class="hoja-columnas">
+                <div class="estructura">
+     Intro: <span class="bat-1">(R1: 8)</span>
 
-(Sim->La)
-Te enredas en estúpidas tretas.
-Persigues peligrosas metas.
-No te dejaré marchar sin saber lo que viniste a hacer.
-Sabrás de lo que soy capaz.
-<span class="puente">
-(Sol->La)
-Casi nadie la conoce, Teseo la olvidó.
-Es la verdadera musa, la Diosa del Amor.
+   Estrofa: <span class="bat-2">(R2: 8+8 + 8+8)</span>
+    Puente: <span class="bat-3">(E1: 7)</span><span class="bat-4">(Br1: 1)</span>
+   Estrofa: <span class="bat-2">(R2: 8+8 + 8+8)</span>
+    Puente: <span class="bat-3">(E1: 7)</span><span class="bat-4">(Br1: 1)</span>
+
+Estribillo: <span class="bat-5">(R2-O: 3)</span><span class="bat-6">(+T: 1)</span>(x3)
+            <span class="bat-5">(R2-O: 3)</span><span class="bat-8">(+2T: 1)</span>
+
+    Puente: <span class="bat-3">(E1: 7)</span><span class="bat-4">(Br1: 1)</span>
+<span class="solo">
+Solo
 </span>
-(Sim->La)
-Visiones de un futuro incierto.
-Tal vez sea mal momento.
-Navegas en las turbias lenguas del desconcierto.
-Verás de lo que soy capaz.
+    Puente: <span class="bat-7">(K: 7)</span><span class="bat-4">(Br1: 1)</span>
+<span class="solo">
+Solo: Re-Mim-Fa#m-Re-La (bis)
+</span>
+    Puente: <span class="bat-3">(E1: 7)</span><span class="bat-4">(Br1: 1)</span>
+     Final: <span class="bat-5">(R2-O: 4)</span>(xn)
+</div>
+                <div class="notas">
 
+
+<span class="letra">En sueños</span> + <span class="letra">Te enredas</span>
+<span class="letra">Casi nadie la conoce</span>
+<span class="letra">Visiones</span> + <span class="letra">Si juegas</span>
+<span class="letra">Casi nadie la conoce</span>
+
+<span class="letra">La noche de Ariadna</span>
+
+
+<span class="letra">Nadie supo qué fue de ella</span>
+
+
+
+<span class="letra">Nadie supo qué fue de ella</span>
+
+
+
+<span class="letra">Casi nadie la conoce</span>
+<span class="letra">El hilo de Ariadna</span>
+</div>
+            </div>
+            <div class="ritmos ritmos--cortos">
+                <div class="ritmo-item bat-1">
+                    <span class="nombre-ritmo">R1</span><img class="ritmo-img" src="../bat/hilo_r1.svg">
+                </div>
+                <div class="ritmo-item bat-2">
+                    <span class="nombre-ritmo">R2</span><img class="ritmo-img" src="../bat/hilo_r2.svg">
+                </div>
+                <div class="ritmo-item bat-3">
+                    <span class="nombre-ritmo">E1</span><img class="ritmo-img" src="../bat/hilo_e1.svg">
+                </div>
+                <div class="ritmo-item bat-4">
+                    <span class="nombre-ritmo">Br1</span><img class="ritmo-img" src="../bat/hilo_br1.svg">
+                </div>
+                <div class="ritmo-item bat-7">
+                    <span class="nombre-ritmo">K</span><img class="ritmo-img" src="../bat/castilla_k.svg">
+                </div>
+                <div class="ritmo-item bat-5">
+                    <span class="nombre-ritmo">R2-O</span><img class="ritmo-img" src="../bat/hilo_r2-o.svg">
+                </div>
+                <div class="ritmo-item bat-6">
+                    <span class="nombre-ritmo">+T</span><img class="ritmo-img" src="../bat/hastasiempre_t.svg">
+                </div>
+                <div class="ritmo-item bat-8">
+                    <span class="nombre-ritmo">+2T</span><img class="ritmo-img" src="../bat/hastasiempre_t2.svg">
+                </div>
+            </div>
+        </section>
+        <pre>
+<span class="nota juanjo">Intro: <span class="bat-1">(R1: 8)</span></span>
+<span class="nota juanjo"><span class="bat-2">(R2: 8+8)</span></span>
 (Sim->La)
-Si juegas perderás la apuesta.
-Tendrás que subir la oferta.
-No te dejaré marchar sin saber por qué quieres jugar.
-Sabrás de lo que soy capaz.
+<span class="bat-2">En sueños lanzas tus lanzas.</span>
+<span class="bat-2">Vives de alianzas.</span>
+<span class="bat-2">Preparas bien para esta noche tu venganza.</span>
+<span class="bat-2">Verás de lo que soy capaz.</span>
+
+<span class="nota juanjo"><span class="bat-2">(R2: 8+8)</span></span>
+(Sim->La)
+<span class="bat-2">Te enredas en estúpidas tretas.</span>
+<span class="bat-2">Persigues peligrosas metas.</span>
+<span class="bat-2">No te dejaré marchar sin saber lo que viniste a hacer.</span>
+<span class="bat-2">Sabrás de lo que soy capaz.</span>
 <span class="puente">
+<span class="nota juanjo"><span class="bat-3">(E1: 7)</span></span>
 (Sol->La)
-Casi nadie la conoce, Teseo la olvidó. 
-Es la verdadera musa, la Diosa del Amor.
+<span class="bat-3">Casi nadie la conoce, Teseo la olvidó.</span>
+<span class="nota juanjo">                                    <span class="bat-4">(Br1: 1)</span></span>
+<span class="bat-3">Es la verdadera musa, la Diosa del A</span><span class="bat-4">mor.</span>
+</span>
+<span class="nota juanjo"><span class="bat-2">(R2: 8+8)</span></span>
+(Sim->La)
+<span class="bat-2">Visiones de un futuro incierto.</span>
+<span class="bat-2">Tal vez sea mal momento.</span>
+<span class="bat-2">Navegas en las turbias lenguas del desconcierto.</span>
+<span class="bat-2">Verás de lo que soy capaz.</span>
+
+<span class="nota juanjo"><span class="bat-2">(R2: 8+8)</span></span>
+(Sim->La)
+<span class="bat-2">Si juegas perderás la apuesta.</span>
+<span class="bat-2">Tendrás que subir la oferta.</span>
+<span class="bat-2">No te dejaré marchar sin saber por qué quieres jugar.</span>
+<span class="bat-2">Sabrás de lo que soy capaz.</span>
+<span class="puente">
+<span class="nota juanjo"><span class="bat-3">(E1: 7)</span></span>
+(Sol->La)
+<span class="bat-3">Casi nadie la conoce, Teseo la olvidó.</span>
+<span class="nota juanjo">                                    <span class="bat-4">(Br1: 1)</span></span>
+<span class="bat-3">Es la verdadera musa, la Diosa del A</span><span class="bat-4">mor.</span>
 </span><span class="estribillo">
-(Sim->La) 
-La noche de Ariadna no se suicidó. 
-Murió por Teseo, Diana la mató. 
-Es el Hilo de Ariadna, él la traiciono.
-Tan sólo la entiende la Diosa del Amor. 
+<span class="nota juanjo"><span class="bat-5">(R2-O: 3)</span>                      <span class="bat-6">(+T: 1)</span></span>
+(Sim->La)
+<span class="bat-5">La noche de Ariadna no se suici</span><span class="bat-6">dó.</span>
+<span class="nota juanjo"><span class="bat-5">(R2-O: 3)</span>                   <span class="bat-6">(+T: 1)</span></span>
+<span class="bat-5">Murió por Teseo, Diana la ma</span><span class="bat-6">tó.</span>
+<span class="nota juanjo"><span class="bat-5">(R2-O: 3)</span>                           <span class="bat-6">(+T: 1)</span></span>
+<span class="bat-5">Es el Hilo de Ariadna, él la traicio</span><span class="bat-6">no.</span>
+<span class="nota juanjo"><span class="bat-5">(R2-O: 3)</span>                          <span class="bat-8">(+2T: 1)</span></span>
+<span class="bat-5">Tan sólo la entiende la Diosa del A</span><span class="bat-8">mor.</span>
 </span><span class="puente">
+<span class="nota juanjo"><span class="bat-3">(E1: 7)</span></span>
 (Sol->La)
-Nadie supo qué fue de ella, si se suicidó.
-Es la verdadera musa, la Diosa del Amor.
+<span class="bat-3">Nadie supo qué fue de ella, si se suicidó.</span>
+<span class="nota juanjo">                                    <span class="bat-4">(Br1: 1)</span></span>
+<span class="bat-3">Es la verdadera musa, la Diosa del A</span><span class="bat-4">mor.</span>
 </span><span class="solo">
 (Sim->La)
-Solo guitarra
+<span class="musicos">Solo guitarra</span>
 </span><span class="puente">
+<span class="nota juanjo"><span class="bat-7">(K: 7)</span></span>
 (Sol->La)
-Nadie supo qué fue de ella, si se suicidó.
-Es la verdadera musa, la Diosa del Amor.
+<span class="bat-7">Nadie supo qué fue de ella, si se suicidó.</span>
+<span class="nota juanjo">                                    <span class="bat-4">(Br1: 1)</span></span>
+<span class="bat-7">Es la verdadera musa, la Diosa del A</span><span class="bat-4">mor.</span>
 </span><span class="solo">
-Solo guitarra saxo y dulzaina
+<span class="musicos">Solo guitarra saxo y dulzaina</span>
 Re -> Mim -> Fa#m -> Re -> La (Bis)
 </span><span class="puente">
+<span class="nota juanjo"><span class="bat-3">(E1: 7)</span></span>
 (Sol->La)
-Casi nadie la conoce, Teseo la olvidó.
-Es la verdadera musa, la Diosa del Amor.
+<span class="bat-3">Casi nadie la conoce, Teseo la olvidó.</span>
+<span class="nota juanjo">                                    <span class="bat-4">(Br1: 1)</span></span>
+<span class="bat-3">Es la verdadera musa, la Diosa del A</span><span class="bat-4">mor.</span>
 </span><span class="estribillo">
-(Sim->La) 
-Es Hilo de Ariadna, es el Hilo de Ariadna...
+<span class="nota juanjo"><span class="bat-5">(R2-O: 4)</span> (xn)</span>
+(Sim->La)
+<span class="bat-5">Es Hilo de Ariadna, es el Hilo de Ariadna...</span>
 </span>
 </pre>
-
+        <div class="youtube" data-md-list="enlaces.youtube">
+            <a aria-label="Escuchar esta canción" class="youtube-button" data-md="tipo" data-md-href="url" target="_blank" title="Escuchar esta canción">
+            </a>
+        </div>
+        <table class="cancion-info">
+            <tbody data-md-list="origen">
+                <tr>
+                    <th>Autor</th>
+                    <td data-md="autor"></td>
+                </tr>
+                <tr>
+                    <th>Álbum</th>
+                    <td data-md="album"></td>
+                </tr>
+                <tr>
+                    <th>Nº</th>
+                    <td data-md="num"></td>
+                </tr>
+                <tr>
+                    <th>Año</th>
+                    <td data-md="año"></td>
+                </tr>
+            </tbody>
+        </table>
     </body>
+    <script src="../../js/acordes.js"></script>
+    <script src="../../js/musicos.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
-
+    <script src="../../js/metadata.js"></script>
+    <script src="../../js/alma.js"></script>
 </html>

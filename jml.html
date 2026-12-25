@@ -3,14 +3,23 @@
 
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>ALMA ARA (JML)</title>
         <link rel="stylesheet" href="css/colores.css">
         <link rel="stylesheet" href="css/estilo.css">
         <link rel="stylesheet" href="css/estilo-texto.css">
+        <link rel="stylesheet" href="css/estilo-alma.css">
     </head>
 
     <body>
+
+        <header id="barra-superior">
+            <div id="lateral-controles">
+                <button id="btn-theme" title="Cambiar tema claro/oscuro" aria-label="Cambiar tema claro/oscuro">🌙</button>
+                <button id="btn-home" title="ALMA: letras y acordes" aria-label="ALMA: letras y acordes">🏠</button>
+                <button id="btn-menu" title="Índice de secciones" aria-label="Índice de secciones">☰</button>
+            </div>
+        </header>
         <div id="barra-fija">
             <h1>ALMA ARA (JML)</h1>
 
@@ -23,100 +32,101 @@
                 </select>
                 <input type="text" id="buscador" placeholder="Buscar canción...">
             </div>
-            <ul class="lista">
-                <li><a href="index.html">ALMA</a></li>
-            </ul>
+
+            <label><input type="checkbox" id="showAlbum">Álbum</label>
+            <label><input type="checkbox" id="showAutor">Autor</label>
         </div>
 
-        <button id="btn-menu">☰</button>
         <div id="secciones-lateral">
             <a href="#list" class="btn-indice">Playlist</a>
             <a href="#alma" class="btn-indice">ALMA ARA</a>
             <a href="#vers" class="btn-indice">Versiones</a>
-            <a href="#bat" class="btn-indice">JML </a>
+            <a href="#bat" class="btn-indice">JML</a>
         </div>
 
-        <button id="btn-theme">🌙</button>
-
-        <h2 id="list">Playlist</h2>
-        <ul class="lista lista_jml">
-            <li><a href="canciones/alma_jml/castilla.html">Castilla</a></li>
-            <li><a href="canciones/alma_jml/melon_de_agua.html">Melón de agua</a></li>
-            <li><a href="canciones/alma_jml/hasta_siempre.html">Hasta siempre</a></li>
-            <li><a href="canciones/alma_jml/hilo_de_ariadna.html">El hilo de Ariadna</a></li>
-            <li><a href="canciones/alma_jml/siempre_por_ti.html">Siempre por ti</a></li>
-            <li><a href="canciones/alma_jml/jimena.html">Jimena</a></li>
-            <li><a href="canciones/alma_jml/a_donde_lo_huido.html">A dónde lo huido</a></li>
-            <li><a href="canciones/alma_jml/vuelve_a_danzar.html">Vuelve a danzar</a></li>
+        <span class="ancla-seccion" id="list" aria-hidden="true"></span>
+        <h2>Playlist</h2>
+        <ul class="lista">
+            <li data-author="ALMA ARA"><a href="canciones/alma/castilla.html?musico=juanjo">Castilla</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/melon_de_agua.html?musico=juanjo">Melón de agua</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/hasta_siempre.html?musico=juanjo">Hasta siempre</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/hilo_de_ariadna.html?musico=juanjo">El hilo de Ariadna</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/siempre_por_ti.html?musico=juanjo">Siempre por ti</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/jimena.html?musico=juanjo">Jimena</a></li>
+            <li data-author="Manu Llorente"><a href="canciones/alma/a_donde_lo_huido.html?musico=juanjo">A dónde lo huido</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/vuelve_a_danzar.html?musico=juanjo">Vuelve a danzar</a></li>
         </ul>
         <ul class="lista">
-            <li><a></a></li>
-        </ul>
-        <ul class="lista lista_jml">
-            <li><a href="canciones/versiones_jml/mr_tambourine_man.html">Mr. Tambourine man</a></li>
-            <li><a href="canciones/versiones_jml/lady_madrid.html">Lady Madrid</a></li>
-            <li><a href="canciones/versiones_jml/handle_with_care.html">Handle with care</a></li>
-            <li><a href="canciones/versiones_jml/marta_sebas_guille_y_los_demas.html">Marta, Sebas, Guille y los demás</a></li>
+            <li class="separador"><a></a></li>
         </ul>
         <ul class="lista">
-            <li><a></a></li>
+            <li data-author="Bob Dylan"><a href="canciones/versiones/mr_tambourine_man.html?musico=juanjo">Mr. Tambourine man</a></li>
+            <li data-author="Pereza" data-album="Aviones"><a href="canciones/versiones/lady_madrid.html?musico=juanjo">Lady Madrid</a></li>
+            <li data-author="Traveling Wilburys"><a href="canciones/versiones/handle_with_care.html?musico=juanjo">Handle with care</a></li>
+            <li data-author="Amaral" data-album="Pájaros en la cabeza"><a href="canciones/versiones/marta_sebas_guille_y_los_demas.html?musico=juanjo">Marta, Sebas, Guille y los demás</a></li>
         </ul>
-        <ul class="lista lista_jml">
-            <li><a href="canciones/alma_jml/cantiga.html">Cantiga</a></li>
-            <li><a href="canciones/alma_jml/edicto_xxi.html">Edicto XXI</a></li>
-            <li><a href="canciones/alma_jml/mi_refugio.html">Mi refugio</a></li>
-            <li><a href="canciones/alma_jml/lagarto_lagarto.html">Lagarto, lagarto</a></li>
-            <li><a href="canciones/alma_jml/tragaluz.html">Tragaluz</a></li>
-            <li><a href="canciones/alma_jml/vuela.html">Vuela</a></li>
-            <li><a href="canciones/alma_jml/tabernarios.html">Tabernarios</a></li>
-        </ul>
-
-        <h2 id="alma">Canciones</h2>
         <ul class="lista">
-            <li><a href="canciones/alma_jml/a_donde_lo_huido.html">A dónde lo huido</a></li>
-            <li><a href="canciones/alma_jml/cantiga.html">Cantiga</a></li>
-            <li><a href="canciones/alma_jml/castilla.html">Castilla</a></li>
-            <li><a href="canciones/alma_jml/edicto_xxi.html">Edicto XXI</a></li>
-            <li><a href="canciones/alma_jml/hilo_de_ariadna.html">El hilo de Ariadna</a></li>
-            <li><a href="canciones/alma_jml/hasta_siempre.html">Hasta siempre</a></li>
-            <li><a href="canciones/alma_jml/jimena.html">Jimena</a></li>
-            <li><a href="canciones/alma_jml/lagarto_lagarto.html">Lagarto, lagarto</a></li>
-            <li><a href="canciones/alma_jml/melon_de_agua.html">Melón de agua</a></li>
-            <li><a href="canciones/alma_jml/mi_refugio.html">Mi refugio</a></li>
-            <li><a href="canciones/alma_jml/siempre_por_ti.html">Siempre por ti</a></li>
-            <li><a href="canciones/alma_jml/sin_ti.html">Sin ti</a></li>
-            <li><a href="canciones/alma_jml/tabernarios.html">Tabernarios</a></li>
-            <li><a href="canciones/alma_jml/tragaluz.html">Tragaluz</a></li>
-            <li><a href="canciones/alma_jml/tu_navidad.html">Tu Navidad</a></li>
-            <li><a href="canciones/alma_jml/vuela.html">Vuela</a></li>
-            <li><a href="canciones/alma_jml/vuelve_a_danzar.html">Vuelve a danzar</a></li>
+            <li class="separador"><a></a></li>
+        </ul>
+        <ul class="lista">
+            <li data-author="ALMA ARA"><a href="canciones/alma/cantiga.html?musico=juanjo">Cantiga</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/edicto_xxi.html?musico=juanjo">Edicto XXI</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/mi_refugio.html?musico=juanjo">Mi refugio</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/lagarto_lagarto.html?musico=juanjo">Lagarto, lagarto</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/tragaluz.html?musico=juanjo">Tragaluz</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/vuela.html?musico=juanjo">Vuela</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/tabernarios.html?musico=juanjo">Tabernarios</a></li>
         </ul>
 
-        <h2 id="vers">Versiones</h2>
+        <span class="ancla-seccion" id="alma" aria-hidden="true"></span>
+        <h2>Canciones</h2>
         <ul class="lista">
-            <li><a href="canciones/versiones_jml/baila_morena.html">Baila, morena</a></li>
-            <li><a href="canciones/versiones_jml/handle_with_care.html">Handle with care</a></li>
-            <li><a href="canciones/versiones_jml/lady_madrid.html">Lady Madrid</a></li>
-            <li><a href="canciones/versiones_jml/marta_sebas_guille_y_los_demas.html">Marta, Sebas, Guille y los demás</a></li>
-            <li><a href="canciones/versiones_jml/mr_tambourine_man.html">Mr. Tambourine man</a></li>
-            <li><a href="canciones/versiones_jml/retales_de_una_vida.html">Retales de una vida</a></li>
-            <li><a href="canciones/versiones_jml/un_velero_llamado_libertad.html">Un velero llamado libertad</a></li>
+            <li data-author="Manu Llorente"><a href="canciones/alma/a_donde_lo_huido.html?musico=juanjo">A dónde lo huido</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/cantiga.html?musico=juanjo">Cantiga</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/castilla.html?musico=juanjo">Castilla</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/edicto_xxi.html?musico=juanjo">Edicto XXI</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/hilo_de_ariadna.html?musico=juanjo">El hilo de Ariadna</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/hasta_siempre.html?musico=juanjo">Hasta siempre</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/jimena.html?musico=juanjo">Jimena</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/lagarto_lagarto.html?musico=juanjo">Lagarto, lagarto</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/melon_de_agua.html?musico=juanjo">Melón de agua</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/mi_refugio.html?musico=juanjo">Mi refugio</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/siempre_por_ti.html?musico=juanjo">Siempre por ti</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/sin_ti.html?musico=juanjo">Sin ti</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/tabernarios.html?musico=juanjo">Tabernarios</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/tragaluz.html?musico=juanjo">Tragaluz</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/tu_navidad.html?musico=juanjo">Tu Navidad</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/vuela.html?musico=juanjo">Vuela</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/vuelve_a_danzar.html?musico=juanjo">Vuelve a danzar</a></li>
         </ul>
 
-        <h2 id="bat">JML</h2>
+        <span class="ancla-seccion" id="vers" aria-hidden="true"></span>
+        <h2>Versiones</h2>
         <ul class="lista">
-            <li><a href="canciones/bateria_jml/baila_morena.html">Again</a></li>
-            <li><a href="canciones/bateria_jml/baila_morena.html">Anybody seen my baby</a></li>
-            <li><a href="canciones/bateria_jml/baila_morena.html">APT</a></li>
-            <li><a href="canciones/bateria_jml/baila_morena.html">Come as you are</a></li>
-            <li><a href="canciones/bateria_jml/baila_morena.html">Entre dos tierras</a></li>
-            <li><a href="canciones/bateria_jml/eye_in_the_sky.html">Eye in the sky</a></li>
-            <li><a href="canciones/bateria_jml/baila_morena.html">Gravity</a></li>
-            <li><a href="canciones/bateria_jml/baila_morena.html">Highway to hell</a></li>
-            <li><a href="canciones/bateria_jml/baila_morena.html">I want to break free</a></li>
-            <li><a href="canciones/bateria_jml/baila_morena.html">The show must go on</a></li>
-            <li><a href="canciones/bateria_jml/baila_morena.html">Vultures</a></li>
-            <li><a href="canciones/bateria_jml/you_know_im_no_good.html">You know I'm no good</a></li>
+            <li data-author="Zucchero"><a href="canciones/versiones/baila_morena.html?musico=juanjo">Baila, morena</a></li>
+            <li data-author="Traveling Wilburys"><a href="canciones/versiones/handle_with_care.html?musico=juanjo">Handle with care</a></li>
+            <li data-author="Pereza" data-album="Aviones"><a href="canciones/versiones/lady_madrid.html?musico=juanjo">Lady Madrid</a></li>
+            <li data-author="Amaral" data-album="Pájaros en la cabeza"><a href="canciones/versiones/marta_sebas_guille_y_los_demas.html?musico=juanjo">Marta, Sebas, Guille y los demás</a></li>
+            <li data-author="Bob Dylan"><a href="canciones/versiones/mr_tambourine_man.html?musico=juanjo">Mr. Tambourine man</a></li>
+            <li data-author="Celtas Cortos"><a href="canciones/versiones/retales_de_una_vida.html?musico=juanjo">Retales de una vida</a></li>
+            <li data-author="José Luis Perales"><a href="canciones/versiones/un_velero_llamado_libertad.html?musico=juanjo">Un velero llamado libertad</a></li>
+        </ul>
+
+        <span class="ancla-seccion" id="bat" aria-hidden="true"></span>
+        <h2>JML</h2>
+        <ul class="lista">
+            <li class="pendiente"><a>Again</a></li>
+            <li class="pendiente"><a>Anybody seen my baby</a></li>
+            <li class="pendiente"><a>APT</a></li>
+            <li class="pendiente"><a>Come as you are</a></li>
+            <li class="pendiente"><a>Entre dos tierras</a></li>
+            <li data-author="The Alan Parsons Project"><a href="canciones/bateria/eye_in_the_sky.html">Eye in the sky</a></li>
+            <li class="pendiente"><a>Gravity</a></li>
+            <li class="pendiente"><a>Highway to hell</a></li>
+            <li class="pendiente"><a>I want to break free</a></li>
+            <li class="pendiente"><a>The show must go on</a></li>
+            <li class="pendiente"><a>Vultures</a></li>
+            <li data-author="Amy Winehouse"><a href="canciones/bateria/you_know_im_no_good.html">You know I'm no good</a></li>
         </ul>
 
         <h2 style="display:none"></h2>
@@ -125,5 +135,6 @@
         <script src="js/barra_lateral.js"></script>
         <script src="js/cambiar_tema.js"></script>
         <script src="js/mostrar.js"></script>
+        <script src="js/alma.js"></script>
     </body>
 </html>

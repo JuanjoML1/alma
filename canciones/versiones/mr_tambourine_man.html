@@ -2,27 +2,56 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Mr. Tambourine man</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Mr. Tambourine man",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 120
+    },
+    "origen": [
+        {
+            "autor": "Bob Dylan",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/musicos.css" rel="stylesheet" />
+        <link href="../../css/modo-letra.css" rel="stylesheet" />
+        <script src="../../js/modo_letra.js"></script>
     </head>
 
     <body>
         <div class="cancion-header">
-            <h1 class="titulo">Mr. Tambourine man</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>120 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../versiones_jml/mr_tambourine_man.html'">JML</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
+                <button onclick="bajarTono()">−</button>
+                <button onclick="subirTono()">+</button>
+                <button onclick="resetTono()">Reset</button>
+                <button onclick="toggleCifrado()">Do → C</button>
             </div>
         </div>
         <pre>
@@ -57,9 +86,35 @@ Hey, Mr. Tambourine Man, play a song for me,
 In the jingle jangle morning, I'll come following you.
 </span>
 </pre>
-
+        <div class="youtube" data-md-list="enlaces.youtube">
+            <a aria-label="Escuchar esta canción" class="youtube-button" data-md="tipo" data-md-href="url" target="_blank" title="Escuchar esta canción">
+            </a>
+        </div>
+        <table class="cancion-info">
+            <tbody data-md-list="origen">
+                <tr>
+                    <th>Autor</th>
+                    <td data-md="autor"></td>
+                </tr>
+                <tr>
+                    <th>Álbum</th>
+                    <td data-md="album"></td>
+                </tr>
+                <tr>
+                    <th>Nº</th>
+                    <td data-md="num"></td>
+                </tr>
+                <tr>
+                    <th>Año</th>
+                    <td data-md="año"></td>
+                </tr>
+            </tbody>
+        </table>
     </body>
+    <script src="../../js/acordes.js"></script>
+    <script src="../../js/musicos.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
-
+    <script src="../../js/metadata.js"></script>
+    <script src="../../js/alma.js"></script>
 </html>

@@ -2,43 +2,116 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>A dónde lo huido</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "A dónde lo huido",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 125
+    },
+    "origen": [
+        {
+            "autor": "Manu Llorente",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/musicos.css" rel="stylesheet" />
+        <link href="../../css/modo-letra.css" rel="stylesheet" />
+        <script src="../../js/modo_letra.js"></script>
     </head>
 
     <body>
         <div class="cancion-header">
-            <h1 class="titulo">A dónde lo huido (Manu Llorente)</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>125 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma_jml/a_donde_lo_huido.html'">JML</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
+                <button onclick="bajarTono()">−</button>
+                <button onclick="subirTono()">+</button>
+                <button onclick="resetTono()">Reset</button>
+                <button onclick="toggleCifrado()">Do → C</button>
             </div>
         </div>
+        <section class="hoja" data-musico="juanjo">
+            <div class="hoja-columnas">
+                <div class="estructura">
+     Intro: <span class="bat-1">(CS: 2)</span>
+ Estrofa 1: <span class="bat-1">(CS: 8+7)</span><span class="bat-2">(T(4): 1)</span>
+Estribillo: <span class="bat-4">(R1-r: 7)</span><span class="bat-5">(Br1: 1)</span>
+
+ Estrofa 1: <span class="bat-3">(R1: 8+7)</span><span class="bat-2">(T(4): 1)</span>
+Estribillo: <span class="bat-4">(R1-r: 8+3)</span><span class="bat-5">(Br1: 1)</span>
+
+ Estrofa 1: <span class="bat-3">(R1: 4+1)</span><span class="bat-2">(T(1): 1)</span><span class="bat-3">(R1: 2)</span>
+Estribillo: <span class="bat-4">(R1-r: 8+8)</span><span class="bat-2">(T(4): 1)</span>
+            <span class="bat-4">(R1-r: 7)</span><span class="bat-5">(Br1: 1)</span>
+
+      Solo:
+</div>
+                <div class="notas">
+Probando a ver qué sale
+</div>
+            </div>
+            <div class="ritmos ritmos--cortos">
+                <div class="ritmo-item bat-1">
+                    <span class="nombre-ritmo">CS</span><img class="ritmo-img" src="../bat/adondelohuido_cs.svg">
+                </div>
+                <div class="ritmo-item bat-2">
+                    <span class="nombre-ritmo">T(4)</span><img class="ritmo-img" src="../bat/adondelohuido_cst.svg">
+                </div>
+                <div class="ritmo-item bat-3">
+                    <span class="nombre-ritmo">R1</span><img class="ritmo-img" src="../bat/vuela_r1.svg">
+                </div>
+                <div class="ritmo-item bat-4">
+                    <span class="nombre-ritmo">R1-r</span><img class="ritmo-img" src="../bat/vuela_r1r.svg">
+                </div>
+                <div class="ritmo-item bat-5">
+                    <span class="nombre-ritmo">Br</span><img class="ritmo-img" src="../bat/adondelohuido_br1.svg">
+                </div>
+            </div>
+        </section>
         <pre>
+<span class="nota juanjo">Intro: <span class="bat-1">(CS: 2)</span></span>
+<span class="nota juanjo"><span class="bat-1">(CS: 8+7)</span></span>
 Lam
-A dónde lo huido el estremecimiento
+<span class="bat-1">A dónde lo huido el estremecimiento</span>
 Mi
-último apenas vislumbrado
+<span class="bat-1">último apenas vislumbrado</span>
 Lam
-que nos atraviesa desde la infancia
+<span class="bat-1">que nos atraviesa desde la infancia</span>
+<span class="nota juanjo">              <span class="bat-2">(CS-t: 1)</span></span>
 Mi
-tan delgada desesperanza.<span class="puente">
+<span class="bat-1">tan delgada de</span><span class="bat-2">sesperanza.</span>
+<span class="puente">
+<span class="nota juanjo">(: )</span>
 Rem                          Lam
 Y así se va diluyendo cada mañana y otra mañana.
 Rem                                 Sol
 La misma de cada invierno, mansa esperanza.
 </span>
+<span class="nota juanjo">(: )</span>
 Lam
 Prefiero la fiebre azul de noviembre,
 Mi
@@ -46,7 +119,9 @@ el silencio de la desolación,
 Lam
 la voz aflautada y suspendida
 Mi
-como bruma sobre sobre el viejo andén.<span class="puente">
+como bruma sobre sobre el viejo andén.
+<span class="puente">
+<span class="nota juanjo">(: )</span>
 Rem                                      Lam
 Dividiendo el tiempo y paisaje, agrio, solemne y encogido.
 Mi              Lam              Sib                Mi Mi7
@@ -57,6 +132,7 @@ Necesito un poema que limpie mi alma
 Mi                  Lam         Mi
 y una justificación para esta mañana.
 <span class="estribillo">
+<span class="nota juanjo">(: )</span>
 Fa                Do
 Un beso limpio para no desencuadernarme.
 Mi
@@ -72,11 +148,38 @@ de esa infancia nunca recuperada,
 de esa vida malgastada.
 </span><span class="solo">
 Lam Mi Lam Mi Rem Lam Rem Sol Fa Do Mi Lam
+<span class="nota juanjo">Solo: (: )</span>
 </span>
 </pre>
-
+        <div class="youtube" data-md-list="enlaces.youtube">
+            <a aria-label="Escuchar esta canción" class="youtube-button" data-md="tipo" data-md-href="url" target="_blank" title="Escuchar esta canción">
+            </a>
+        </div>
+        <table class="cancion-info">
+            <tbody data-md-list="origen">
+                <tr>
+                    <th>Autor</th>
+                    <td data-md="autor"></td>
+                </tr>
+                <tr>
+                    <th>Álbum</th>
+                    <td data-md="album"></td>
+                </tr>
+                <tr>
+                    <th>Nº</th>
+                    <td data-md="num"></td>
+                </tr>
+                <tr>
+                    <th>Año</th>
+                    <td data-md="año"></td>
+                </tr>
+            </tbody>
+        </table>
     </body>
+    <script src="../../js/acordes.js"></script>
+    <script src="../../js/musicos.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
-
+    <script src="../../js/metadata.js"></script>
+    <script src="../../js/alma.js"></script>
 </html>

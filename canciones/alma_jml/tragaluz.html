@@ -2,25 +2,51 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Tragaluz</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
-        <link rel="stylesheet" href="../../css/estilo-bat.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Tragaluz",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 152
+    },
+    "origen": [
+        {
+            "autor": "ALMA ARA",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/estilo-bat.css" rel="stylesheet" />
     </head>
 
-    <body>
+    <body data-indice="jml.html">
         <div class="cancion-header">
-            <h1 class="titulo">Tragaluz</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>152 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../jml.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma/tragaluz.html'">Volver</button>
+                <button onclick="window.location.href='../alma/tragaluz.html'" title="Letra y acordes" aria-label="Letra y acordes">🎸</button>
             </div>
         </div>
         <div class="control-zoom">
@@ -71,35 +97,35 @@ Probando a ver qué sale
 Intro:   (Mim -> Fa#m) x2
 (Mim-Lam) x2
 </span>
-Mim			Lam
+Mim                     Lam
 Oigo muerte por el tragaluz,
 ves el féretro de cristal,
 el resto de mi muerte aquí,
 no fue una guerra nuclear, ¿verdad?<span class="puente">
-Re				Sol
+Re                              Sol
 tu indiferencia exterminó la humanidad
-Mim				Lam
+Mim                             Lam
 tu equidistancia la igualdad
-Re				Sol
+Re                              Sol
 no es un oasis tal vez sea una ilusión
-Mim				Re
+Mim                             Re
 de aquella estéril ambición.
 </span><span class="solo">
 (Mim-Lam) x2
 </span>
-Mim 			Lam
+Mim                     Lam
 Seis pronombres sin hogar
 Provocan siempre mi ansiedad
 Verdad o demencia social
 Por favor no enreden más (sin más)<span class="puente">
-Re				Sol
+Re                              Sol
 Aquel diablo sabe bien cómo triunfar
-Mim				Lam
+Mim                             Lam
 líbranos de nuestro mal
-Re				Sol
+Re                              Sol
 Esas carencias siempre sirven al poder
-Mim				Re
-Se fue la orilla del edén 
+Mim                             Re
+Se fue la orilla del edén
 
 (¡¡¡Rompe el cristal¡¡¡)
 <span class="solo">
@@ -112,25 +138,26 @@ La#->Rem->Solm->Lam
 La#->Rem->Sol->Fa->Mim
 (dulzainas mi,mib,mi)(si,la#,si)
 </span>
-Mim			Lam
+Mim                     Lam
 De quien prescinde tu ambición,
 No hay amor en la exclusión
 Donde hay pecado hay pecador
 Oigo muerte por el tragaluz ¿y tú?<span class="puente">
-Re				Sol
+Re                              Sol
 Si vendo el alma no me dejarán gritar
-Mim				Lam
+Mim                             Lam
 En esta yerma infiel crueldad
-Re				Sol
+Re                              Sol
 Destino de trileros, triste y negra luz
-Mim				Re
+Mim                             Re
 Líbranos de Gadú
 </span>
 </pre>
-
     </body>
+    <script src="../../js/acordes.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
+    <script src="../../js/metadata.js"></script>
     <script src="../../js/zoom.js"></script>
-
+    <script src="../../js/alma.js"></script>
 </html>

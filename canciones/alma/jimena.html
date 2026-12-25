@@ -2,97 +2,221 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Jimena</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Jimena",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 110
+    },
+    "origen": [
+        {
+            "autor": "ALMA ARA",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/musicos.css" rel="stylesheet" />
+        <link href="../../css/modo-letra.css" rel="stylesheet" />
+        <script src="../../js/modo_letra.js"></script>
     </head>
 
     <body>
         <div class="cancion-header">
-            <h1 class="titulo">Jimena</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>110 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma_jml/jimena.html'">JML</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
+                <button onclick="bajarTono()">−</button>
+                <button onclick="subirTono()">+</button>
+                <button onclick="resetTono()">Reset</button>
+                <button onclick="toggleCifrado()">Do → C</button>
             </div>
         </div>
-        <pre>
-(Do-Lam-Sol-Fa-Sol)
-Son las seis de la mañana,
-otra noche sin dormir.
-No me quedan más lugares
-a donde pueda recurrir.
+        <section class="hoja" data-musico="juanjo">
+            <div class="hoja-columnas">
+                <div class="estructura">
+     Intro: <span class="bat-1">(Intro: 4+8)</span>
+   Estrofa: <span class="bat-1">(Intro: 8+8)</span>
+Estribillo: <span class="bat-2">(Ch: 7)</span><span class="bat-4">(FT: 1)</span>
 
-Tan sólo obtengo una mentira
-que no paran de repetir:
-la falsa y necia consigna
-de que todos luchan por mí.
+   Estrofa: <span class="bat-5">(R1: 4)</span>
+Estribillo: <span class="bat-6">(E1: 8)</span>
+
+   Estrofa: <span class="bat-5">(R1: 4)</span>
+Estribillo: <span class="bat-6">(E1: 8)</span>
+
+      Solo: <span class="bat-8">(R2: 4 + 3)</span><span class="bat-9">(+3T: 1)</span>
+
+   Estrofa: <span class="bat-7">(R1-r: 4 + 4)</span>
+Estribillo: <span class="bat-10">(Platos: 7)</span><span class="bat-4">(FT: 1)</span>
+
+     Final: <span class="bat-7">(R1-r: 4)</span>
+</div>
+                <div class="notas">
+Probando a ver qué sale
+</div>
+            </div>
+            <div class="ritmos ritmos--cortos">
+                <div class="ritmo-item bat-1">
+                    <span class="nombre-ritmo">Intro</span><img class="ritmo-img" src="../bat/ladymadrid_intro.svg">
+                </div>
+                <div class="ritmo-item bat-2">
+                    <span class="nombre-ritmo">Ch</span><img class="ritmo-img" src="../bat/jimena_charles.svg">
+                </div>
+                <div class="ritmo-item bat-3">
+                    <span class="nombre-ritmo">HT</span><img class="ritmo-img" src="../bat/jimena_toms.svg">
+                </div>
+                <div class="ritmo-item bat-4">
+                    <span class="nombre-ritmo">FT</span><img class="ritmo-img" src="../bat/jimena_toms2.svg">
+                </div>
+                <div class="ritmo-item bat-6">
+                    <span class="nombre-ritmo">E1</span><img class="ritmo-img" src="../bat/hastasiempre_e1.svg">
+                </div>
+                <div class="ritmo-item bat-8">
+                    <span class="nombre-ritmo">R2</span><img class="ritmo-img" src="../bat/hastasiempre_r1.svg">
+                </div>
+                <div class="ritmo-item bat-9">
+                    <span class="nombre-ritmo">+3T</span><img class="ritmo-img" src="../bat/jimena_3t.svg">
+                </div>
+            </div>
+            <div class="ritmos ritmos--largos">
+                <div class="ritmo-item bat-5">
+                    <span class="nombre-ritmo">R1</span><img class="ritmo-img" src="../bat/jimena_r.svg">
+                </div>
+                <div class="ritmo-item bat-7">
+                    <span class="nombre-ritmo">R1-r</span><img class="ritmo-img" src="../bat/jimena_r-r.svg">
+                </div>
+            </div>
+        </section>
+        <pre>
+<span class="nota juanjo">Intro: <span class="bat-1">(Intro: 4+8)</span></span>
+<span class="nota juanjo"><span class="bat-1">(Intro: 8+8)</span></span>
+(Do-Lam-Sol-Fa-Sol)
+<span class="bat-1">Son las seis de la mañana,</span>
+<span class="bat-1">otra noche sin dormir.</span>
+<span class="bat-1">No me quedan más lugares</span>
+<span class="bat-1">a donde pueda recurrir.</span>
+
+<span class="bat-1">Tan sólo obtengo una mentira</span>
+<span class="bat-1">que no paran de repetir:</span>
+<span class="bat-1">la falsa y necia consigna</span>
+<span class="bat-1">de que todos luchan por mí.</span>
 <span class="estribillo">
-(-------FA-SOL---------)
-Pero la letra no espera
-y Jimena ha de comer,
-con sus ojitos de perla
-que nadie pueda oscurecer.
+<span class="nota juanjo"><span class="bat-2">(Ch: 7)</span></span>
+(-------Fa-Sol---------)
+<span class="bat-2">Pero la letra no espera</span>
+<span class="bat-2">y Jimena ha de comer,</span>
+<span class="bat-2">con sus ojitos de perla</span>
+<span class="nota juanjo">                      <span class="bat-4">(FT: 1)</span></span>
+<span class="bat-2">que nadie pueda oscure</span><span class="bat-4">cer.</span>
 </span>
-(Do-Lam-Sol-Fa-Sol) (Flauta)
-Robaron vida y mil riquezas
-como un imperio colonial.
-Ahora el miedo y mil complejos
-ayudan al señor feudal.
+<span class="musicos">(Do-Lam-Sol-Fa-Sol) (Flauta)</span>
+<span class="nota juanjo"><span class="bat-5">(R1: 4)</span></span>
+<span class="bat-5">Robaron vida y mil riquezas</span>
+<span class="bat-5">como un imperio colonial.</span>
+<span class="bat-5">Ahora el miedo y mil complejos</span>
+<span class="bat-5">ayudan al señor feudal.</span>
 <span class="estribillo">
-(-------FA-SOL---------)
-Me niego a estar tan callada
-aceptando todo igual.
-Empiezo a estar indignada,
-será que aún tengo dignidad.
+<span class="nota juanjo"><span class="bat-6">(E1: 8)</span></span>
+(-------Fa-Sol---------)
+<span class="bat-6">Me niego a estar tan callada</span>
+<span class="bat-6">aceptando todo igual.</span>
+<span class="bat-6">Empiezo a estar indignada,</span>
+<span class="bat-6">será que aún tengo dignidad.</span>
 </span>
+<span class="nota juanjo"><span class="bat-5">(R1: 4)</span></span>
 (Re-Sim-La-Sol-La)
-Aún me siento castellana,
-aunque rompieran su unidad,
-Historia y noble cultura
-que algunos quieren olvidar.
+<span class="bat-5">Aún me siento castellana,</span>
+<span class="bat-5">aunque rompieran su unidad,</span>
+<span class="bat-5">Historia y noble cultura</span>
+<span class="bat-5">que algunos quieren olvidar.</span>
 <span class="estribillo">
-(-------SOL-LA---------)
-Te robarán tu futuro
-negando voz e identidad.
-¿Por qué se niega lo justo
-y premian la desigualdad?
+<span class="nota juanjo"><span class="bat-6">(E1: 8)</span></span>
+(-------Sol-La---------)
+<span class="bat-6">Te robarán tu futuro</span>
+<span class="bat-6">negando voz e identidad.</span>
+<span class="bat-6">¿Por qué se niega lo justo</span>
+<span class="bat-6">y premian la desigualdad?</span>
 </span><span class="solo">
+<span class="nota juanjo">Solo: <span class="bat-8">(R2: 4 + 3)</span><span class="bat-9">(+3T: 1)</span></span>
 (Sol, Re, Mim) bis
 </span>
+<span class="nota juanjo"><span class="bat-7">(R1-r: 4 + 4)</span></span>
 (Do-Lam-Sol-Fa-Sol)
-Y esa olvidada Castilla
-de la que tuve que partir
-por un futuro incierto,
-pero ya nadie queda allí.
+<span class="bat-7">Y esa olvidada Castilla</span>
+<span class="bat-7">de la que tuve que partir</span>
+<span class="bat-7">por un futuro incierto,</span>
+<span class="bat-7">pero ya nadie queda allí.</span>
 
-Habrá un día no muy lejano,
-tal vez por justa dignidad,
-en la que un pueblo castellano
-ensalce al fin su identidad.
+<span class="bat-7">Habrá un día no muy lejano,</span>
+<span class="bat-7">tal vez por justa dignidad,</span>
+<span class="bat-7">en la que un pueblo castellano</span>
+<span class="bat-7">ensalce al fin su identidad.</span>
 <span class="estribillo">
-(-------FA-SOL---------)
-Y los ojos de Jimena
-verán un sol hasta el mar
-sobre la eterna Castilla
-de justicia y libertad.
+<span class="nota juanjo"><span class="bat-10">(Platos: 7)</span></span>
+(-------Fa-Sol---------)
+<span class="bat-10">Y los ojos de Jimena</span>
+<span class="bat-10">verán un sol hasta el mar</span>
+<span class="bat-10">sobre la eterna Castilla</span>
+<span class="nota juanjo">                   <span class="bat-4">(FT: 1)</span></span>
+<span class="bat-10">de justicia y liber</span><span class="bat-4">tad.</span>
 </span><span class="solo">
 (Do-Lam-Sol-Fa-Sol)
-(Todo)
+<span class="musicos">(Todo)</span>
+<span class="nota juanjo">Final: <span class="bat-7">(R1-r: 4)</span></span>
 </span>
 </pre>
-
+        <div class="youtube" data-md-list="enlaces.youtube">
+            <a aria-label="Escuchar esta canción" class="youtube-button" data-md="tipo" data-md-href="url" target="_blank" title="Escuchar esta canción">
+            </a>
+        </div>
+        <table class="cancion-info">
+            <tbody data-md-list="origen">
+                <tr>
+                    <th>Autor</th>
+                    <td data-md="autor"></td>
+                </tr>
+                <tr>
+                    <th>Álbum</th>
+                    <td data-md="album"></td>
+                </tr>
+                <tr>
+                    <th>Nº</th>
+                    <td data-md="num"></td>
+                </tr>
+                <tr>
+                    <th>Año</th>
+                    <td data-md="año"></td>
+                </tr>
+            </tbody>
+        </table>
     </body>
+    <script src="../../js/acordes.js"></script>
+    <script src="../../js/musicos.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
-
+    <script src="../../js/metadata.js"></script>
+    <script src="../../js/alma.js"></script>
 </html>

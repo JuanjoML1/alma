@@ -2,112 +2,205 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Lagarto, lagarto</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Lagarto, lagarto",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 135
+    },
+    "origen": [
+        {
+            "autor": "ALMA ARA",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/musicos.css" rel="stylesheet" />
+        <link href="../../css/modo-letra.css" rel="stylesheet" />
+        <script src="../../js/modo_letra.js"></script>
     </head>
 
     <body>
         <div class="cancion-header">
-            <h1 class="titulo">Lagarto, lagarto</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>135 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma_jml/lagarto_lagarto.html'">JML</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
+                <button onclick="bajarTono()">−</button>
+                <button onclick="subirTono()">+</button>
+                <button onclick="resetTono()">Reset</button>
+                <button onclick="toggleCifrado()">Do → C</button>
             </div>
         </div>
+        <section class="hoja" data-musico="juanjo">
+            <div class="hoja-columnas">
+                <div class="estructura">
+   Estrofa: <span class="bat-2">(R1: 12)</span>         |
+    Puente: <span class="bat-3">(HT: 7)</span><span class="bat-4">(DT: 1)</span>   | (x2)
+Estribillo: <span class="bat-4">(DT: 4)</span>          |
+
+   Estrofa: <span class="bat-2">(R1: 12)</span>
+    Puente: <span class="bat-1">(K: 8+8+8)</span>
+Estribillo: <span class="bat-4">(DT: 4)</span>
+
+      Solo: <span class="bat-2">()</span>
+Estribillo: <span class="bat-4">(DT: 6)</span>
+
+   Estrofa: <span class="bat-2">(R1: 12)</span>
+    Puente: <span class="bat-3">(HT: 6)</span><span class="bat-4">(DT: 2)</span>
+            <span class="bat-3">(HT: 6)</span><span class="bat-4">(DT: 3)</span>
+Estribillo: <span class="bat-4">(DT: 4)</span>
+</div>
+                <div class="notas">
+Probando a ver qué sale
+</div>
+            </div>
+            <div class="ritmos ritmos--cortos">
+                <div class="ritmo-item bat-1">
+                    <span class="nombre-ritmo">K</span><img class="ritmo-img" src="../bat/castilla_k.svg">
+                </div>
+                <div class="ritmo-item bat-2">
+                    <span class="nombre-ritmo">R1</span><img class="ritmo-img" src="../bat/melon_r2.svg">
+                </div>
+                <div class="ritmo-item bat-3">
+                    <span class="nombre-ritmo">DT</span><img class="ritmo-img" src="../bat/hilo_r2.svg">
+                </div>
+                <div class="ritmo-item bat-4">
+                    <span class="nombre-ritmo">HT</span><img class="ritmo-img" src="../bat/lagarto_ht.svg">
+                </div>
+            </div>
+        </section>
         <pre>
-LA LAsus4    SI   RE            LA
+La Lasus4    Si   Re            La
 Tengo que hablar con el flamante titular.
 Tiene que ver lo que no puede rechazar.
 Algo imprescindible, algo vital para triunfar.
 <span class="puente">
-SOL            SIm,
+Sol            Sim,
 Tal vez no seas feliz, necesites algo más.
-RE                LA LA7
+Re                La La7
 Busca bien el matiz, piensa y di
 
 "qué más da, qué más da".
 </span><span class="estribillo">
-MI Misus4            MI7
+Mi Misus4            Mi7
 Lagarto, lagarto. (x2)
 </span>
-LA LAsus4    SI      RE            LA
+La Lasus4    Si      Re            La
 Cuando te digan "sólo tú me entiendes"
 "Tan sólo tú sabes lo que quieres"
 "Si estoy contigo el tiempo se detiene"
 <span class="puente">
-SOL            SIm,
+Sol            Sim,
 Piensa si eres feliz, si alguna vez supiste amar,
-RE            LA LA7
+Re            La La7
 mira bien el cariz, piensa y di qué más da.
 
 "qué más da, qué más da".
 </span><span class="estribillo">
-MI Misus4            MI7
+Mi Misus4            Mi7
 Lagarto, lagarto. (x2)
 </span>
-LA LAsus4    SI      RE            LA 
+La Lasus4    Si      Re            La
 "El que tuvo retuvo", "qué presencia sin igual",
 "La cara es el espejo de tu alma angelical",
 "Ay, mira, tú, somos tal para cual".
 <span class="puente">
-SOL                    SIm,    
+Sol                    Sim,
 Piensa si eres feliz, si alguna vez supiste amar,
 Re                    La
 dime qué persigues, qué es lo que ves al madrugar.
 
-SOL                    SIm,    
+Sol                    Sim,
 Cuál es tu día a día, tal vez pienses en cambiar,
 Re                        Fa#m
 pero si no haces nada tal vez nada cambiará.
 
-Sol                     LA
+Sol                     La
 La peor terapia es piensa y di
 
 "qué más da, qué más da, qué más da".
 </span><span class="estribillo">
-MI Mi sus4            MI7 
+<span class="musicos">Mi Mi sus4            Mi7</span>
 Lagarto, lagarto. (x2)
 </span><span class="solo">
-(Solos, Guitarra, Piano, Dulzaina)
-LA LAsus4    SI …RE        LA (1Dulzaina)
-LA LAsus4    SI …RE        LA (2Dulzaina)
+<span class="musicos">(Solos, Guitarra, Piano, Dulzaina)</span>
+La Lasus4    Si …Re        La (1Dulzaina)
+La Lasus4    Si …Re        La (2Dulzaina)
 </span><span class="estribillo">
-SOL  Sim  RE  Fa#m  Sol La   Mi Mi7
+Sol  Sim  Re  Fa#m  Sol La   Mi Mi7
 Lagarto, lagarto. (x3)
 </span>
-LA LAsus4        SI      RE        LA
+La Lasus4        Si      Re        La
 "Compañeros hasta aquí, hasta aquí hemos llegado",
 "no se puede tolerar esta injusticia universal",
 "para esto hemos venido y os vamos a salvar".
 <span class="puente">
-SOL            SIm,    
+Sol            Sim,
 Otro salva patrias, otra estafa piramidal,
-RE            LA,
+Re            La,
 otra revolución que seguro acaba igual
 
-SOL            Sim,                    RE,      
-Por eso PIENSA,    SIENTE,         AMA, 
-LA LAsus4 Parando
+Sol            Sim,                    Re,
+Por eso PIENSA,    SIENTE,         AMA,
+<span class="musicos">La Lasus4 Parando</span>
 SIGUE LIBRE, VIVE LIBRE, PIENSA LIBRE y DI...
 </span><span class="estribillo">
-MI                  MI7 ….        [LA]
+Mi                  Mi7 ….        [La]
 Lagarto, lagarto. (x2)
 </span>
 </pre>
-
+        <div class="youtube" data-md-list="enlaces.youtube">
+            <a aria-label="Escuchar esta canción" class="youtube-button" data-md="tipo" data-md-href="url" target="_blank" title="Escuchar esta canción">
+            </a>
+        </div>
+        <table class="cancion-info">
+            <tbody data-md-list="origen">
+                <tr>
+                    <th>Autor</th>
+                    <td data-md="autor"></td>
+                </tr>
+                <tr>
+                    <th>Álbum</th>
+                    <td data-md="album"></td>
+                </tr>
+                <tr>
+                    <th>Nº</th>
+                    <td data-md="num"></td>
+                </tr>
+                <tr>
+                    <th>Año</th>
+                    <td data-md="año"></td>
+                </tr>
+            </tbody>
+        </table>
     </body>
+    <script src="../../js/acordes.js"></script>
+    <script src="../../js/musicos.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
-
+    <script src="../../js/metadata.js"></script>
+    <script src="../../js/alma.js"></script>
 </html>

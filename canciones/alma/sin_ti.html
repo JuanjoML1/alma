@@ -2,83 +2,148 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Sin ti</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Sin ti",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 111
+    },
+    "origen": [
+        {
+            "autor": "ALMA ARA",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/musicos.css" rel="stylesheet" />
+        <link href="../../css/modo-letra.css" rel="stylesheet" />
+        <script src="../../js/modo_letra.js"></script>
     </head>
 
     <body>
         <div class="cancion-header">
-            <h1 class="titulo">Sin ti</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>111 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma_jml/sin_ti.html'">JML</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
+                <button onclick="bajarTono()">−</button>
+                <button onclick="subirTono()">+</button>
+                <button onclick="resetTono()">Reset</button>
+                <button onclick="toggleCifrado()">Do → C</button>
             </div>
         </div>
         <pre>
-Do	     SolSus4	Do		SolSus4	 Do
-Te digo mi nombre 	esperando tu mirada,
-Do		Sol		Lam				Sol	        Fa	     	Fa7Sus2
+Do           Solsus4    Do              Solsus4  Do
+Te digo mi nombre       esperando tu mirada,
+Do              Sol             Lam                             Sol             Fa              Fa7sus2
 Que tus ojos despierten a la memoria,    esta vez ausente, perdida, lejana.
-Do		Sol		Fa					Fa7Sus2			
-Te digo mi nombre, 		queriendo encontrar el camino,<span class="puente">
-Mim			Lam	Mim			Lam		
-ese que recorrimos, 	ese que me vuelva a ti,</span>
-Rem			Fa				Fa7Sus2		        Do
-ese de la edad temprana donde la mirada recoge...sorpresas cada día.<span class="puente">
-Mim		Lam		Mim					Lam
-Y ya no te encuentro,  		en el baúl ya no encuentro nada,</span>
-Rem				Fa			Fa7Sus2		Do
-solo un ápice de esperanza 	de volver a encontrarte, 		(quizás)
-Sol		Fa						Do
-Y te digo mi nombre 		para nacerte de nuevo,
-Rem			Fa			Fa7Sus2	
-para recuperar lo aprendido y salir contigo...<span class="puente">
-Sol#7 				Sol7
-en las esperadas mañanas,</span>
-Fa			Fa7Sus2			Mim	
-entre el límite de los sueños y los despertares
-Do			Sol		Do				Sol
-Para nacerte entre los campos,   en lo bueno, en los placeres, 
-Mim			Lam				Mim
-en la belleza que no se esconde,  	de ti
+Do              Sol             Fa                                      Fa7sus2
+Te digo mi nombre,              queriendo encontrar el camino,
 <span class="puente">
-Sol#7							Sol7
-Hoy te vuelvo a ver, 	un espejismo del deseo,</span>
-Fa			Do	SolSus4		Do
-Y te digo mi nombre y despierto del sueño (x2)<span class="puente">
-Mim				Lam 		Mim				Lam
-Sin manos porque no tengo las tuyas,  sin corazón porque te lo llevaste</span>
-Rem 				Fa			FaSus2		
+Mim                     Lam     Mim                     Lam
+ese que recorrimos,     ese que me vuelva a ti,
+</span>
+Rem                     Fa                              Fa7sus2                 Do
+ese de la edad temprana donde la mirada recoge...sorpresas cada día.
+<span class="puente">
+Mim             Lam             Mim                                     Lam
+Y ya no te encuentro,           en el baúl ya no encuentro nada,
+</span>
+Rem                             Fa                      Fa7sus2         Do
+solo un ápice de esperanza      de volver a encontrarte,                (quizás)
+Sol             Fa                                              Do
+Y te digo mi nombre             para nacerte de nuevo,
+Rem                     Fa                      Fa7sus2
+para recuperar lo aprendido y salir contigo...
+<span class="puente">
+Sol#7                           Sol7
+en las esperadas mañanas,
+</span>
+Fa                      Fa7sus2                 Mim
+entre el límite de los sueños y los despertares
+Do                      Sol             Do                              Sol
+Para nacerte entre los campos,   en lo bueno, en los placeres,
+Mim                     Lam                             Mim
+en la belleza que no se esconde,        de ti
+<span class="puente">
+Sol#7                                                   Sol7
+Hoy te vuelvo a ver,    un espejismo del deseo,
+</span>
+Fa                      Do      Solsus4         Do
+Y te digo mi nombre y despierto del sueño (x2)
+<span class="puente">
+Mim                             Lam             Mim                             Lam
+Sin manos porque no tengo las tuyas,  sin corazón porque te lo llevaste
+</span>
+Rem                             Fa                      Fasus2
 Porque quiero volver a verte en la luz desesperada
-Sol		Fa			FaSus2
+Sol             Fa                      Fasus2
 Para divisar el campo de las amapolas
-Mim			Lam		Sol
+Mim                     Lam             Sol
 Cuando madre abría la ventana
-Fa					Do  	Sol				Do
+Fa                                      Do      Sol                             Do
 Y juntos imaginábamos a solas  ,   (Y juntos jugábamos a solas)
 <span class="puente">
-Sol#7						Sol 7
-Hoy te vuelvo a ver, un espejismo del deseo,</span>
-Fa		Do		SolSus4		Do
+Sol#7                                           Sol7
+Hoy te vuelvo a ver, un espejismo del deseo,
+</span>
+Fa              Do              Solsus4         Do
 te digo mi nombre y despierto del sueño  (x2)
 <span class="solo">
-Saxo:   (Mim   Lam) X2   Fa	  Fasus2   Sol#7    Sol 7,  (Fa Do SolSus4 Do)  X2
+<span class="musicos">Saxo:   (Mim   Lam) X2   Fa       Fasus2   Sol#7    Sol 7,  (Fa Do Solsus4 Do)  X2</span>
 </span>
 </pre>
-
+        <div class="youtube" data-md-list="enlaces.youtube">
+            <a aria-label="Escuchar esta canción" class="youtube-button" data-md="tipo" data-md-href="url" target="_blank" title="Escuchar esta canción">
+            </a>
+        </div>
+        <table class="cancion-info">
+            <tbody data-md-list="origen">
+                <tr>
+                    <th>Autor</th>
+                    <td data-md="autor"></td>
+                </tr>
+                <tr>
+                    <th>Álbum</th>
+                    <td data-md="album"></td>
+                </tr>
+                <tr>
+                    <th>Nº</th>
+                    <td data-md="num"></td>
+                </tr>
+                <tr>
+                    <th>Año</th>
+                    <td data-md="año"></td>
+                </tr>
+            </tbody>
+        </table>
     </body>
+    <script src="../../js/acordes.js"></script>
+    <script src="../../js/musicos.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
-
+    <script src="../../js/metadata.js"></script>
+    <script src="../../js/alma.js"></script>
 </html>

@@ -2,25 +2,51 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Tabernarios</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
-        <link rel="stylesheet" href="../../css/estilo-bat.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Tabernarios",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 115
+    },
+    "origen": [
+        {
+            "autor": "ALMA ARA",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/estilo-bat.css" rel="stylesheet" />
     </head>
 
-    <body>
+    <body data-indice="jml.html">
         <div class="cancion-header">
-            <h1 class="titulo">Tabernarios</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>115 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../jml.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma/tabernarios.html'">Volver</button>
+                <button onclick="window.location.href='../alma/tabernarios.html'" title="Letra y acordes" aria-label="Letra y acordes">🎸</button>
             </div>
         </div>
         <div class="control-zoom">
@@ -45,7 +71,7 @@
             <pre class="bateria-estructura">
 Estrofa: <span class="bat-10">(Silencio: 8+3)</span><span class="bat-1">(Br1: 1)</span>
 
-  Intro: 
+  Intro:
 
 Estrofa: <span class="bat-3">(R1: 8)</span><span class="bat-2">(R2: 3)</span><span class="bat-1">(Br1: 1)</span> (x2)
 
@@ -83,7 +109,7 @@ siempre caminando, siempre a punto de explorar.
 Viendo mil rincones con tanto que contar,
 la cara de la abuela y mil momentos que guardar.
 <span class="estribillo">
-Pero por favor que nos dejen en paz, en paz y libertad, 
+Pero por favor que nos dejen en paz, en paz y libertad,
 si somos tabernarios y no me encerrarán.
 </span>
 (Roberto)
@@ -126,10 +152,11 @@ Pero por favor que nos dejen en paz, en paz y libertad,
 si somos tabernarios y a quién le va a importar.
 </span>
 </pre>
-
     </body>
+    <script src="../../js/acordes.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
+    <script src="../../js/metadata.js"></script>
     <script src="../../js/zoom.js"></script>
-
+    <script src="../../js/alma.js"></script>
 </html>

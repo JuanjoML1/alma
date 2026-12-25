@@ -1,0 +1,209 @@
+/* =====================================================
+   modo-letra.css
+   Estilo para el público: letras.html y las canciones que se
+   abren desde ella (…/cancion.html?letra).
+   Todo cuelga de html.modo-letra, así que no afecta a la
+   versión normal de las canciones.
+   ===================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600&display=swap');
+
+html.modo-letra {
+    --fondo: #14100e;
+    --tinta: #f4ece0;
+    --suave: #b5a795;
+    --cobre: #d98a55;
+    --linea: rgba(217, 138, 85, .28);
+    --titulos: "Cormorant Garamond", Georgia, serif;
+
+    background: radial-gradient(ellipse max(70vw, 420px) 420px at 50% 0, #3a1a20 0, transparent 100%) no-repeat var(--fondo);
+    color-scheme: dark;
+}
+
+html.modo-letra body,
+html.modo-letra body.dark {
+    box-sizing: border-box;
+    max-width: 760px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 28px 22px 64px;
+    background: none;
+    color: var(--tinta);
+    font-family: "Source Sans 3", system-ui, sans-serif;
+}
+
+html.modo-letra ::selection {
+    background: #7b2e3a;
+    color: #fff;
+}
+
+html.modo-letra :focus-visible {
+    outline: 2px solid var(--cobre);
+    outline-offset: 3px;
+}
+
+/* -----------------------------------------------------
+   Lista de canciones (letras.html)
+   ----------------------------------------------------- */
+.portada {
+    margin: 0 0 28px;
+    text-align: center;
+}
+
+.portada h1 {
+    margin: 0;
+}
+
+/* El fondo negro del logo desaparece sobre el de la página */
+.portada img {
+    display: block;
+    width: min(100%, 400px);
+    height: auto;
+    margin: 0 auto;
+    mix-blend-mode: screen;
+}
+
+.portada p {
+    margin: 18px 0 0;
+    font-family: var(--titulos);
+    font-size: 1.5rem;
+    font-style: italic;
+    color: var(--cobre);
+}
+
+.repertorio {
+    counter-reset: cancion;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--linea);
+}
+
+.repertorio li {
+    counter-increment: cancion;
+    border-bottom: 1px solid var(--linea);
+}
+
+.repertorio a {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    padding: 13px 8px;
+    color: var(--tinta);
+    font-family: var(--titulos);
+    font-size: 1.65rem;
+    font-weight: 600;
+    line-height: 1.15;
+    text-decoration: none;
+    transition: background .2s, color .2s;
+}
+
+.repertorio a::before {
+    content: counter(cancion);
+    flex: 0 0 1.4em;
+    color: var(--cobre);
+    font-size: 1.3rem;
+    font-weight: 500;
+    text-align: right;
+}
+
+.repertorio a:hover,
+.repertorio a:active {
+    background: rgba(217, 138, 85, .12);
+    color: #fff;
+}
+
+/* -----------------------------------------------------
+   Canción
+   ----------------------------------------------------- */
+html.modo-letra .cancion-header {
+    display: block;
+    margin: 0 0 32px;
+    padding: 0 0 22px;
+    text-align: center;
+    border-bottom: 1px solid var(--linea);
+}
+
+html.modo-letra .cancion-header .titulo {
+    font-family: var(--titulos);
+    font-size: clamp(2.5rem, 10vw, 4rem);
+    font-weight: 600;
+    line-height: 1.05;
+    text-wrap: balance;
+}
+
+html.modo-letra .cancion-header .autor {
+    margin: 10px 0 0;
+    color: var(--suave);
+    font-size: 1.1rem;
+}
+
+/* Nada de esto le hace falta al público */
+html.modo-letra .tono,
+html.modo-letra #controls-container,
+html.modo-letra .youtube,
+html.modo-letra .cancion-info {
+    display: none !important;
+}
+
+/* "Volver", siempre a mano mientras se lee */
+html.modo-letra #main-controls {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 10;
+    justify-content: center;
+    margin: 0;
+    padding: 26px 0 max(14px, env(safe-area-inset-bottom));
+    background: linear-gradient(transparent, var(--fondo) 55%);
+    pointer-events: none;
+}
+
+html.modo-letra #back-button {
+    padding: 11px 24px;
+    border: 1px solid var(--cobre);
+    border-radius: 999px;
+    background: var(--fondo);
+    color: var(--tinta);
+    font: 600 1rem "Source Sans 3", system-ui, sans-serif;
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+html.modo-letra #back-button:hover {
+    background: #7b2e3a;
+}
+
+/* !important: transponer.js pone el tamaño y las columnas en el propio <pre> */
+html.modo-letra pre {
+    visibility: hidden;     /* hasta que alma.js quita los acordes */
+    width: fit-content !important;
+    max-width: 100%;
+    margin: 0 auto 40px;
+    column-count: 1 !important;
+    font-family: inherit;
+    font-size: clamp(1.2rem, 4.8vw, 1.45rem) !important;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}
+
+html.modo-letra body.letra-lista pre {
+    visibility: visible;
+}
+
+html.modo-letra pre .estribillo,
+html.modo-letra pre .puente,
+html.modo-letra pre .solo {
+    display: block;
+    margin: 1.3em 0;
+    color: inherit;
+    font-weight: normal;
+}
+
+html.modo-letra pre .estribillo {
+    padding: 4px 0 4px 18px;
+    border-left: 3px solid var(--cobre);
+    color: #ffd9b8;
+    font-weight: 600;
+}

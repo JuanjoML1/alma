@@ -1,0 +1,57 @@
+/* =====================================================
+   estilo-alma.css
+   Lo que solo existe en ALMA (índices y canciones).
+   El resto (colores, estilo, estilo-texto) es una copia
+   idéntica de acordes / cantoralNSB: no se toca aquí.
+   ===================================================== */
+
+/* Cabecera: el tempo sale de los metadatos (solo el número) */
+.bpm:not(:empty)::after {
+    content: " bpm";
+}
+
+/* Líneas para los músicos (entradas, solos, quién canta…):
+   discretas en modo tocar; alma.js las quita en modo cantar */
+pre .musicos {
+    font-weight: normal;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+/* Índice JML: hueco entre bloques de la playlist y canciones pendientes */
+.lista .separador a {
+    padding: 0.4em;
+    background: none;
+}
+
+.lista .pendiente a {
+    opacity: 0.45;
+    cursor: default;
+}
+
+/* En móvil, los botones de la canción bajan de línea si no caben */
+#main-controls {
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+#controls-container {
+    flex-wrap: wrap;
+}
+
+/* Selector de músico: mismo aspecto que el de instrumento de Cantoral */
+#instrumento-lateral .opcion-musico {
+    width: 100%;
+    flex-shrink: 0;
+    border: none;
+    border-left: 4px solid transparent;
+    font: inherit;
+    font-weight: bold;
+    text-align: left;
+    cursor: pointer;
+}
+
+#instrumento-lateral .opcion-musico[aria-pressed="true"] {
+    border-left-color: var(--estribillo);
+    background-color: var(--hover-lista);
+}

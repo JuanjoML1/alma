@@ -2,25 +2,57 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Lady Madrid</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
-        <link rel="stylesheet" href="../../css/estilo-bat.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Lady Madrid",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 120
+    },
+    "origen": [
+        {
+            "autor": "Pereza",
+            "album": "Aviones",
+            "num": 3,
+            "año": 2009
+        },
+        {
+            "autor": "Revólver, Pereza",
+            "album": "Playlist",
+            "num": 1,
+            "año": 2024
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/estilo-bat.css" rel="stylesheet" />
     </head>
 
-    <body>
+    <body data-indice="jml.html">
         <div class="cancion-header">
-            <h1 class="titulo">Lady Madrid</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>120 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../jml.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../versiones/lady_madrid.html'">Volver</button>
+                <button onclick="window.location.href='../versiones/lady_madrid.html'" title="Letra y acordes" aria-label="Letra y acordes">🎸</button>
             </div>
         </div>
         <div class="control-zoom">
@@ -78,7 +110,7 @@
         <ul class="lista">
             <li><a href="../../canciones/versiones_jml/handle_with_care.html">Handle with care</a></li>
         </ul>
-        <pre>
+        <pre class="bateria-estructura">
      Intro: <span class="bat-1">(Intro: 2)</span>
 
    Estrofa: <span class="bat-1">(Intro: 8)</span>
@@ -109,7 +141,7 @@ Intro: Do Fa Do Sol
 Más bonita que ninguna, ponía a la peña de pie,
 con más noches que la luna, estaba todo bien.
 Probaste fortuna en 1996,
-de Málaga hasta La Coruña, durmiendo en la estación de tren. 
+de Málaga hasta La Coruña, durmiendo en la estación de tren.
 
 (Intro: 6)
 La estrella de los tejados, lo mas rock & roll de por aquí,
@@ -149,10 +181,11 @@ Lady Madrid, Lady Madrid.
 </span>
 <span class="bat-9">(R1-ride-t: 1)</span>
 </pre>
-
     </body>
+    <script src="../../js/acordes.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
+    <script src="../../js/metadata.js"></script>
     <script src="../../js/zoom.js"></script>
-
+    <script src="../../js/alma.js"></script>
 </html>

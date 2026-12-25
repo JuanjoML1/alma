@@ -2,25 +2,51 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Edicto XXI</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
-        <link rel="stylesheet" href="../../css/estilo-bat.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Edicto XXI",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 215
+    },
+    "origen": [
+        {
+            "autor": "ALMA ARA",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/estilo-bat.css" rel="stylesheet" />
     </head>
 
-    <body>
+    <body data-indice="jml.html">
         <div class="cancion-header">
-            <h1 class="titulo">Edicto XXI</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>215 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../jml.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma/edicto_xxi.html'">Volver</button>
+                <button onclick="window.location.href='../alma/edicto_xxi.html'" title="Letra y acordes" aria-label="Letra y acordes">🎸</button>
             </div>
         </div>
         <div class="control-zoom">
@@ -130,10 +156,11 @@ Lara la, la la, lara la larala larala la.
 Lara la, la la, lara la larala <span class="bat-4">larala la.</span>
 </span>
 </pre>
-
     </body>
+    <script src="../../js/acordes.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
+    <script src="../../js/metadata.js"></script>
     <script src="../../js/zoom.js"></script>
-
+    <script src="../../js/alma.js"></script>
 </html>

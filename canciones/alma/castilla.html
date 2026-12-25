@@ -2,63 +2,171 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Castilla</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Castilla",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 140
+    },
+    "origen": [
+        {
+            "autor": "ALMA ARA",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/musicos.css" rel="stylesheet" />
+        <link href="../../css/modo-letra.css" rel="stylesheet" />
+        <script src="../../js/modo_letra.js"></script>
     </head>
 
     <body>
         <div class="cancion-header">
-            <h1 class="titulo">Castilla</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>140 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma_jml/castilla.html'">JML</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
+                <button onclick="bajarTono()">−</button>
+                <button onclick="subirTono()">+</button>
+                <button onclick="resetTono()">Reset</button>
+                <button onclick="toggleCifrado()">Do → C</button>
             </div>
         </div>
-        <pre>
-Intro 1: (Órgano, Pito, Percusión, Laúd, Túbular)
-Re - Sol - Re - La - Re - Sim - La - Re
+        <section class="hoja" data-musico="juanjo">
+            <div class="hoja-columnas">
+                <div class="estructura">
+     Intro 1: <span class="bat-1">(I: 4+4 + 4+2)</span>
+     Intro 2: <span class="bat-1">(I: 4+4 + 4+1)</span><span class="bat-2">(K: 1)</span>
 
-Intro 2: (+ Voz, + Guitarra)
-Re - Sol - Re - La - Re - Sim - La - Re<span class="estribillo">
-Sabrá el pinar tejer su hogar, albergue resonar, 
-sabrán los campos respirar, su sol, sudor y paz,
+  Castilla 1: <span class="bat-2">(K: 4+4)</span><span class="bat-3">(R1: 4+4)</span>
+
+Castilla 2.1: <span class="bat-4">(R2: 4+4)</span><span class="bat-3">(R1: 4+4)</span>
+Castilla 2.2: <span class="bat-4">(R2: 4+4)</span><span class="bat-3">(R1: 4+3)</span>
+              <span class="bat-6">(Br2: 1)</span>
+
+  Castilla 3: <span class="bat-10">(Silencio: 4)</span><span class="bat-4">(R2: 4)</span>
+              <span class="bat-3">(R1: 4+4)</span>
+
+       Break: <span class="bat-4">(R2: 1)</span>
+              <span class="bat-5">(Br1: 1)</span>
+
+Castilla 4.1: <span class="bat-3">(R1: 4+4 + 4+4)</span>
+Castilla 4.2: <span class="bat-3">(R1: 4+4 + 4+4)</span>
+</div>
+                <div class="notas">
+
+<span class="letra">Sabrá el pinar</span>
+
+
+
+
+
+Fa - Sol
+
+(Sólo bajo)
+
+
+
+Sol - La - Si
+</div>
+            </div>
+            <div class="ritmos ritmos--cortos">
+                <div class="ritmo-item bat-3">
+                    <span class="nombre-ritmo">R1</span><img class="ritmo-img" src="../bat/hilo_r1.svg">
+                </div>
+                <div class="ritmo-item bat-4">
+                    <span class="nombre-ritmo">R2</span><img class="ritmo-img" src="../bat/hilo_r2.svg">
+                </div>
+                <div class="ritmo-item bat-5">
+                    <span class="nombre-ritmo">Br1</span><img class="ritmo-img" src="../bat/castilla_br1.svg">
+                </div>
+                <div class="ritmo-item bat-6">
+                    <span class="nombre-ritmo">Br2</span><img class="ritmo-img" src="../bat/castilla_br2.svg">
+                </div>
+                <div class="ritmo-item bat-2">
+                    <span class="nombre-ritmo">K</span><img class="ritmo-img" src="../bat/castilla_k.svg">
+                </div>
+            </div>
+            <div class="ritmos ritmos--largos">
+                <div class="ritmo-item bat-1">
+                    <span class="nombre-ritmo">Intro</span><img class="ritmo-img" src="../bat/castilla_intro1.svg">
+                </div>
+            </div>
+        </section>
+        <pre>
+<span class="musicos">Intro 1: (Órgano, Pito, Percusión, Laúd, Túbular)</span>
+<span class="nota juanjo"><span class="bat-1">(Intro1: (4+4) + (4+2) )</span></span>
+<span class="bat-1">Re - Sol - Re - La - Re - Sim - La - Re</span>
+
+<span class="musicos">Intro 2: (+ Voz, + Guitarra)</span>
+<span class="bat-1">Re - Sol - Re - La - Re - Sim - La - Re</span>
+<span class="estribillo">
+<span class="nota juanjo"><span class="bat-1">(Intro1: 4+4)</span></span>
+<span class="bat-1">Sabrá el pinar tejer su hogar, albergue resonar,</span>
+<span class="bat-1">sabrán los campos respirar, su sol, sudor y paz,</span>
+<span class="nota juanjo"><span class="bat-1">(Intro1: 4+1)</span><span class="bat-2">(K: 1)</span></span>
 y ven a ser, a escuchar, el eco de tu andar,
 y siempre tornarás.
 </span>
-Castilla 1 (x1): (Piano-Flauta, Pito Castellano, Batería, Bajo, Guitarra)
-Nota   (Fa#) 
-Re - La - Sol - La7 (x2) 
-Mi - La - Sol - La7 (x2)
+<span class="musicos">Castilla 1 (x1): (Piano-Flauta, Pito Castellano, Batería,</span>
+<span class="musicos">Bajo, Guitarra)</span>
+<span class="musicos">Nota   (Fa#)</span>
+<span class="nota juanjo"><span class="bat-2">(K: 4+4)</span></span>
+<span class="bat-2">Re - La - Sol - La7 (x2)</span>
+<span class="nota juanjo"><span class="bat-3">(R1: 4+4)</span></span>
+<span class="bat-3">Mi - La - Sol - La7 (x2)</span>
 
-Castilla 2 (x2): (+ Laúd)
-Nota (Si)
-Sol - Re - Do - Re7 (x2)
-La - Re - Do - Re7 (x2)<span class="puente">
-Salida -> La -> Re -> Do -> Fa-Sol
+<span class="musicos">Castilla 2 (x2): (+ Laúd)</span>
+<span class="musicos">Nota (Si)</span>
+<span class="nota juanjo"><span class="bat-4">(R2: 4+4)</span></span>
+<span class="bat-4">Sol - Re - Do - Re7 (x2)</span>
+<span class="nota juanjo"><span class="bat-3">(R1: 4+4)</span>   2ª vuelta: <span class="bat-3">(R1: 4+3)</span><span class="bat-6">(Br2: 1) en Fa-Sol</span></span>
+<span class="bat-3">La - Re - Do - Re7 (x2)</span>
+<span class="puente">
+<span class="musicos">Salida -> La -> Re -> Do -> Fa-Sol</span>
 </span>
-Castilla 3: (x1): (Batería, Bajo, Guitarra)
-Nota (Mi)
-Do - Sol - Fa - Sol7 (x2) 
-Re - Sol - Fa - Sol7 (x2)<span class="puente">
-Salida -> ...Sol -> La -> Si (cortado)
+<span class="musicos">Castilla 3: (x1): (Batería, Bajo, Guitarra)</span>
+<span class="musicos">Nota (Mi)</span>
+<span class="nota juanjo"><span class="bat-10">(Silencio: 4)</span><span class="bat-4">(R2: 4)</span></span>
+<span class="bat-4">Do - Sol - Fa - Sol7 (x2)</span>
+<span class="nota juanjo"><span class="bat-3">(R1: 4+4)</span></span>
+<span class="bat-3">Re - Sol - Fa - Sol7 (x2)</span>
+<span class="puente">
+<span class="nota juanjo"><span class="bat-4">(R2: 1) en La</span> <span class="bat-5">(Br1: 1) en Si</span></span>
+<span class="musicos">Salida -> ...Sol -> La -> Si (cortado)</span>
 </span>
-Castilla 4: (x2): (Batería, Bajo, Guitarra)
-Nota (Fa#)
-Re - La - Sol - La7 (x2)
-Mi - La - Sol - La7 (x2)<span class="puente">
-Salida -> Mi -> La -> Sol -> La - Re
+<span class="musicos">Castilla 4: (x2): (Batería, Bajo, Guitarra)</span>
+<span class="musicos">Nota (Fa#)</span>
+<span class="nota juanjo"><span class="bat-3">(R1: 4+4)</span></span>
+<span class="bat-3">Re - La - Sol - La7 (x2)</span>
+<span class="nota juanjo"><span class="bat-3">(R1: 4+4)</span></span>
+<span class="bat-3">Mi - La - Sol - La7 (x2)</span>
+<span class="puente">
+<span class="musicos">Salida -> Mi -> La -> Sol -> La - Re</span>
 </span><span class="estribillo">
+<span class="nota juanjo">Castilla 4, 2ª vuelta: <span class="bat-3">(R1: 4+4 + 4+4)</span></span>
 Vuelve a gritar pon tu voz en lo más pequeño
 y no aceptes sin más, que da igual, que es un vano empeño.
 
@@ -66,9 +174,35 @@ y no aceptes sin más, que da igual, que es un vano empeño.
 una esperanza de ver siempre tu futuro.
 </span>
 </pre>
-
+        <div class="youtube" data-md-list="enlaces.youtube">
+            <a aria-label="Escuchar esta canción" class="youtube-button" data-md="tipo" data-md-href="url" target="_blank" title="Escuchar esta canción">
+            </a>
+        </div>
+        <table class="cancion-info">
+            <tbody data-md-list="origen">
+                <tr>
+                    <th>Autor</th>
+                    <td data-md="autor"></td>
+                </tr>
+                <tr>
+                    <th>Álbum</th>
+                    <td data-md="album"></td>
+                </tr>
+                <tr>
+                    <th>Nº</th>
+                    <td data-md="num"></td>
+                </tr>
+                <tr>
+                    <th>Año</th>
+                    <td data-md="año"></td>
+                </tr>
+            </tbody>
+        </table>
     </body>
+    <script src="../../js/acordes.js"></script>
+    <script src="../../js/musicos.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
-
+    <script src="../../js/metadata.js"></script>
+    <script src="../../js/alma.js"></script>
 </html>

@@ -2,108 +2,213 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Siempre por ti</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Siempre por ti",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 85
+    },
+    "origen": [
+        {
+            "autor": "ALMA ARA",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/musicos.css" rel="stylesheet" />
+        <link href="../../css/modo-letra.css" rel="stylesheet" />
+        <script src="../../js/modo_letra.js"></script>
     </head>
 
     <body>
         <div class="cancion-header">
-            <h1 class="titulo">Siempre por ti</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>85 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma_jml/siempre_por_ti.html'">JML</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
+                <button onclick="bajarTono()">−</button>
+                <button onclick="subirTono()">+</button>
+                <button onclick="resetTono()">Reset</button>
+                <button onclick="toggleCifrado()">Do → C</button>
             </div>
         </div>
+        <section class="hoja" data-musico="juanjo">
+            <div class="hoja-columnas">
+                <div class="estructura">
+     Intro: <span class="bat-4">(Charles: 8)</span>
+
+   Estrofa: <span class="bat-1">(R1: 8)</span>
+Estribillo: <span class="bat-2">(R1-r: 7)</span>
+
+   Estrofa: <span class="bat-1">(R1: 8)</span>
+Estribillo: <span class="bat-2">(R1-r: 8)</span>
+
+   Estrofa: <span class="bat-3">(R2: 8)</span>
+Estribillo: <span class="bat-2">(R1-r: 7)</span>
+
+      Solo: (: )
+
+   Estrofa: <span class="bat-3">(R2: 8)</span>
+Estribillo: <span class="bat-2">(R1-r: 9)</span>
+</div>
+                <div class="notas">
+Probando a ver qué sale
+</div>
+            </div>
+            <div class="ritmos ritmos--cortos">
+                <div class="ritmo-item bat-1">
+                    <span class="nombre-ritmo">R1</span><img class="ritmo-img" src="../bat/siempreporti_r1.svg">
+                </div>
+                <div class="ritmo-item bat-2">
+                    <span class="nombre-ritmo">R1-r</span><img class="ritmo-img" src="../bat/siempreporti_r1r.svg">
+                </div>
+                <div class="ritmo-item bat-4">
+                    <span class="nombre-ritmo">Ch</span><img class="ritmo-img" src="../bat/jimena_charles.svg">
+                </div>
+            </div>
+            <div class="ritmos ritmos--largos">
+                <div class="ritmo-item bat-3">
+                    <span class="nombre-ritmo">R2</span><img class="ritmo-img" src="../bat/siempreporti_r2.svg">
+                </div>
+            </div>
+        </section>
         <pre>
 <span class="solo">
-Intro
+<span class="nota juanjo"><span class="bat-10">(Charles: )</span></span>
+<span class="musicos">Intro</span>
 </span>
+<span class="nota juanjo"><span class="bat-1">(R1: 8)</span></span>
 Re                           La
-Valiente prisa por venir, luz blanca sin tamiz.
+<span class="bat-1">Valiente prisa por venir, luz blanca sin tamiz.</span>
 Sim                           Fa#m
-Larga espera a sorprender, inmenso mundo para ti.
+<span class="bat-1">Larga espera a sorprender, inmenso mundo para ti.</span>
 Re                         La
-Perdóname si alguna vez no supe ver por dónde ir.
+<span class="bat-1">Perdóname si alguna vez no supe ver por dónde ir.</span>
 Sim                          Fa#m
-Eterna duda y algún temor para el que ignora en su rincón.
+<span class="bat-1">Eterna duda y algún temor para el que ignora en su rincón.</span>
 <span class="estribillo">
-Sol                        
-Siempre he visto de tu lado,
-                     Re
-a Dios llevándote la mano,
-    La                           Sim
-y a los demás viviendo un gran regalo,
-Fa#m
-siempre por ti.
-</span>
-Raudal de vida y de pasión en lo más fútil no menor.
-Tan sólo buscas tu lugar y algún amigo en el vagón.
-Perdóname si alguna vez sordo y ciego quise andar.
-Vuela siempre al caminar como un amable capitán.
-<span class="estribillo">
-Sol                        
-Siempre he visto de tu lado,
-                     Re
-a Dios llevándote la mano,
-    La                           Sim
-y a los demás viviendo un gran regalo,
-Fa#m            Sol La
-siempre por ti, siempre por ti.
-</span>
-Do                               Sol
-Menuda historia quieres vivir, la de crecer en igualdad, 
-Lam                            Mim
-Hacerte un hombre y decidir qué te conviene de verdad.
-Do                          Sol
-Tal vez amar a una mujer y por tus sueños trabajar.
-Lam                         Mim
-Enséñale a esta sociedad que también quieres tu lugar.
-<span class="estribillo">
-Fa
-Que nadie te arrebate nunca
-                       Do
-ni tus derechos ni tus sueños. (Do)
-Sol                                  Lam
-Si no quieren perder también algo de cielo.
-Mim
-Siempre por ti.
-</span><span class="solo">
-Punteo Do, Sol, Lam, mim, Fa, Do  Sol-La:>Re..
-</span>
-Re                             La
-Que nadie esconda nunca tu luz ni mercadee tu bondad.
-Sim                        Fa#m
-Savia nueva en la sociedad si te quieren escuchar.
-Re                            La
-Vano instrumento para medrar, falsa bula para andar. 
-Sim                   Fa#m
-Abrázame y cuéntame y llévame en tu caminar.
-<span class="estribillo">
+<span class="nota juanjo"><span class="bat-2">(R1-r: 7)</span></span>
 Sol
-Que nadie te arrebate nunca
+<span class="bat-2">Siempre he visto de tu lado,</span>
+                     Re
+<span class="bat-2">a Dios llevándote la mano,</span>
+    La                           Sim
+<span class="bat-2">y a los demás viviendo un gran regalo,</span>
+Fa#m
+<span class="bat-2">siempre por ti.</span>
+</span>
+<span class="nota juanjo"><span class="bat-1">(R1: 8)</span></span>
+<span class="bat-1">Raudal de vida y de pasión en lo más fútil no menor.</span>
+<span class="bat-1">Tan sólo buscas tu lugar y algún amigo en el vagón.</span>
+<span class="bat-1">Perdóname si alguna vez sordo y ciego quise andar.</span>
+<span class="bat-1">Vuela siempre al caminar como un amable capitán.</span>
+<span class="estribillo">
+<span class="nota juanjo"><span class="bat-2">(R1-r: 8)</span></span>
+Sol
+<span class="bat-2">Siempre he visto de tu lado,</span>
+                     Re
+<span class="bat-2">a Dios llevándote la mano,</span>
+    La                           Sim
+<span class="bat-2">y a los demás viviendo un gran regalo,</span>
+Fa#m            Sol La
+<span class="bat-2">siempre por ti, siempre por ti.</span>
+</span>
+<span class="nota juanjo"><span class="bat-3">(R2: 8)</span></span>
+Do                               Sol
+<span class="bat-3">Menuda historia quieres vivir, la de crecer en igualdad,</span>
+Lam                            Mim
+<span class="bat-3">Hacerte un hombre y decidir qué te conviene de verdad.</span>
+Do                          Sol
+<span class="bat-3">Tal vez amar a una mujer y por tus sueños trabajar.</span>
+Lam                         Mim
+<span class="bat-3">Enséñale a esta sociedad que también quieres tu lugar.</span>
+<span class="estribillo">
+<span class="nota juanjo"><span class="bat-2">(R1-r: 7)</span></span>
+Fa
+<span class="bat-2">Que nadie te arrebate nunca</span>
+                       Do      (Do)
+<span class="bat-2">ni tus derechos ni tus sueños.</span>
+Sol                                  Lam
+<span class="bat-2">Si no quieren perder también algo de cielo.</span>
+Mim
+<span class="bat-2">Siempre por ti.</span>
+</span><span class="solo">
+<span class="nota juanjo">Solo: (: )</span>
+<span class="musicos">Punteo Do, Sol, Lam, Mim, Fa, Do  Sol-La:>Re..</span>
+</span>
+<span class="nota juanjo"><span class="bat-3">(R2: 8)</span></span>
+Re                             La
+<span class="bat-3">Que nadie esconda nunca tu luz ni mercadee tu bondad.</span>
+Sim                        Fa#m
+<span class="bat-3">Savia nueva en la sociedad si te quieren escuchar.</span>
+Re                            La
+<span class="bat-3">Vano instrumento para medrar, falsa bula para andar.</span>
+Sim                   Fa#m
+<span class="bat-3">Abrázame y cuéntame y llévame en tu caminar.</span>
+<span class="estribillo">
+<span class="nota juanjo"><span class="bat-2">(R1-r: 9)</span></span>
+Sol
+<span class="bat-2">Que nadie te arrebate nunca</span>
                        Re
-ni tus derechos ni tus sueños.
+<span class="bat-2">ni tus derechos ni tus sueños.</span>
 La                                   Sim
-Si no quieren perder también algo de cielo.
+<span class="bat-2">Si no quieren perder también algo de cielo.</span>
 Fa#m            Sol             La
-Siempre por ti, siempre por ti, siempre por ti.
+<span class="bat-2">Siempre por ti, siempre por ti, siempre por ti.</span>
 </span>
 (Re)
 </pre>
-
+        <div class="youtube" data-md-list="enlaces.youtube">
+            <a aria-label="Escuchar esta canción" class="youtube-button" data-md="tipo" data-md-href="url" target="_blank" title="Escuchar esta canción">
+            </a>
+        </div>
+        <table class="cancion-info">
+            <tbody data-md-list="origen">
+                <tr>
+                    <th>Autor</th>
+                    <td data-md="autor"></td>
+                </tr>
+                <tr>
+                    <th>Álbum</th>
+                    <td data-md="album"></td>
+                </tr>
+                <tr>
+                    <th>Nº</th>
+                    <td data-md="num"></td>
+                </tr>
+                <tr>
+                    <th>Año</th>
+                    <td data-md="año"></td>
+                </tr>
+            </tbody>
+        </table>
     </body>
+    <script src="../../js/acordes.js"></script>
+    <script src="../../js/musicos.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
-
+    <script src="../../js/metadata.js"></script>
+    <script src="../../js/alma.js"></script>
 </html>

@@ -2,59 +2,88 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Retales de una vida</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Retales de una vida",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 125
+    },
+    "origen": [
+        {
+            "autor": "Celtas Cortos",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/musicos.css" rel="stylesheet" />
+        <link href="../../css/modo-letra.css" rel="stylesheet" />
+        <script src="../../js/modo_letra.js"></script>
     </head>
 
     <body>
         <div class="cancion-header">
-            <h1 class="titulo">Retales de una vida</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>125 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../versiones_jml/retales_de_una_vida.html'">JML</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
+                <button onclick="bajarTono()">−</button>
+                <button onclick="subirTono()">+</button>
+                <button onclick="resetTono()">Reset</button>
+                <button onclick="toggleCifrado()">Do → C</button>
             </div>
         </div>
         <pre>
 <span class="solo">
-INTRO:  REm - FA - DO – Rem
+INTRO:  Rem - Fa - Do – Rem
 </span>
-REm
+Rem
 De los retales de una vida, sale una canción,
-      FA                     DO
+      Fa                     Do
  y de los sueños rotos en el corazón
-               REm
+               Rem
 de ese amor perdido, del que no queda ya nada.
 
-REm
+Rem
 De las batallas perdidas, sale un ganador.
-                 FA
+                 Fa
 De las batallas ganadas, sale un perdedor.
-                 DO                       REm
+                 Do                       Rem
 de las sonrisas al viento, hay lágrimas derramadas.
 <span class="estribillo">
-SIb              FA             DO
+Sib              Fa             Do
 Y los recuerdos al aire me besan la cara.
-SIb              FA             DO
+Sib              Fa             Do
 Sólo recuerdo lo bueno, de lo malo nada.
-SIb              FA             DO
+Sib              Fa             Do
 Aún queda tiempo pa´ el viento, vaya donde vaya,
-SIb              FA     DO
+Sib              Fa     Do
 y que me lleve volando, a tocar a otra guitarra.
 </span><span class="solo">
-RIFF: (1 X)  REm - FA - DO - REm
+<span class="musicos">RIFF: (1 X)  Rem - Fa - Do - Rem</span>
 </span>
-(REm - FA - DO - REm)
+(Rem - Fa - Do - Rem)
 De los grandes subidones, siempre hay un bajón.
 De las grandes amistades, siempre hay un traidor.
 De los acordes mayores, es el más grande y menor.
@@ -63,34 +92,62 @@ De las grandes ocasiones, alguna hay mejor.
 De los grandes perdedores, hay un ganador.
 De sí el mejor del equipo el latido del corazón.
 <span class="estribillo">
-SIb             FA              DO
+Sib             Fa              Do
 Y los recuerdos al aire me besan la cara.
-SIb               FA            DO
+Sib               Fa            Do
 Sólo recuerdo lo bueno, de lo malo nada.
-SIb               FA            DO
+Sib               Fa            Do
 Aún queda tiempo pa´ el viento, vaya donde vaya,
-SIb               FA     DO
+Sib               Fa     Do
 y que me lleve volando, a tocar a otra guitarra.
 </span><span class="solo">
-RIFF: (1 X)  REm - FA - DO - REm
+<span class="musicos">RIFF: (1 X)  Rem - Fa - Do - Rem</span>
 </span><span class="estribillo">
-SIb               FA         DO
+Sib               Fa         Do
 Y los recuerdos al aire.
-SIb               FA         DO
+Sib               Fa         Do
 Sólo recuerdo lo bueno.
-SIb               FA         DO
+Sib               Fa         Do
 Aún queda tiempo pa´ el viento.
-SIb               FA     DO
+Sib               Fa     Do
 Y que me lleve volando, a tocar a otra guitarra.
 </span><span class="solo">
-RIFF: (1 X) REm - FA - DO - REm   SOLO UN RASGUEO
-      (1 X) REm - FA - DO - REm  RECUPERA RITMO UUHUUUHUHU
-      (1 X) REm - FA - DO - REm  FIN CON UN RASGUEO DE Rem
+<span class="musicos">RIFF: (1 X) Rem - Fa - Do - Rem   SOLO UN RASGUEO</span>
+<span class="musicos">      (1 X) Rem - Fa - Do - Rem  RECUPERA RITMO</span>
+<span class="musicos">UUHUUUHUHU</span>
+<span class="musicos">      (1 X) Rem - Fa - Do - Rem  FIN CON UN</span>
+<span class="musicos">RASGUEO DE Rem</span>
 </span>
 </pre>
-
+        <div class="youtube" data-md-list="enlaces.youtube">
+            <a aria-label="Escuchar esta canción" class="youtube-button" data-md="tipo" data-md-href="url" target="_blank" title="Escuchar esta canción">
+            </a>
+        </div>
+        <table class="cancion-info">
+            <tbody data-md-list="origen">
+                <tr>
+                    <th>Autor</th>
+                    <td data-md="autor"></td>
+                </tr>
+                <tr>
+                    <th>Álbum</th>
+                    <td data-md="album"></td>
+                </tr>
+                <tr>
+                    <th>Nº</th>
+                    <td data-md="num"></td>
+                </tr>
+                <tr>
+                    <th>Año</th>
+                    <td data-md="año"></td>
+                </tr>
+            </tbody>
+        </table>
     </body>
+    <script src="../../js/acordes.js"></script>
+    <script src="../../js/musicos.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
-
+    <script src="../../js/metadata.js"></script>
+    <script src="../../js/alma.js"></script>
 </html>

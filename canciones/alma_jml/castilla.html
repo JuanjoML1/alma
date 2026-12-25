@@ -2,28 +2,53 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Castilla</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
-        <link rel="stylesheet" href="../../css/estilo-bat.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Castilla",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 140
+    },
+    "origen": [
+        {
+            "autor": "ALMA ARA",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/estilo-bat.css" rel="stylesheet" />
     </head>
 
-    <body>
+    <body data-indice="jml.html">
         <div class="cancion-header">
-            <h1 class="titulo">Castilla</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>140 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../jml.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma/castilla.html'">Volver</button>
+                <button onclick="window.location.href='../alma/castilla.html'" title="Letra y acordes" aria-label="Letra y acordes">🎸</button>
             </div>
         </div>
-
         <div class="bateria-grid">
             <pre class="bateria-estructura">
      Intro 1: <span class="bat-1">(I: 4+4 + 4+2)</span>
@@ -61,7 +86,6 @@ Fa - Sol
 Sol - La - Si
             </pre>
         </div>
-        </pre>
         <div class="ritmos ritmos--cortos">
             <div class="ritmo-item bat-3">
                 <span class="nombre-ritmo">R1</span><img class="ritmo-img" src="../bat/hilo_r1.svg">
@@ -112,7 +136,7 @@ Re - Sol - Re - La - Re - Sim - La - Re
 Intro 2:<span class="bat-1">
 Re - Sol - Re - La - Re - Sim - La - Re
 (Intro1: 4+4)
-<span class="estribillo">Sabrá el pinar tejer su hogar, albergue resonar, 
+<span class="estribillo">Sabrá el pinar tejer su hogar, albergue resonar,
 sabrán los campos respirar, su sol, sudor y paz,</span>
 (Intro1: 4+1)</span><span class="bat-2">(K: 1)</span>
 <span class="estribillo">y ven a ser, a escuchar, el eco de tu andar,
@@ -166,10 +190,11 @@ y no aceptes sin más, que da igual, que es un vano empeño.
 una esperanza de ver siempre tu futuro.
 </span>
 </pre>
-
     </body>
+    <script src="../../js/acordes.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
+    <script src="../../js/metadata.js"></script>
     <script src="../../js/zoom.js"></script>
-
+    <script src="../../js/alma.js"></script>
 </html>

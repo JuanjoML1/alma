@@ -1,0 +1,212 @@
+/* =====================================================
+   musicos.css
+   Capas de cada músico: notas en la letra y hoja propia.
+   Solo ALMA. Cómo se escriben: js/musicos.js.
+   ===================================================== */
+
+:root {
+    --letra: #333333;
+
+    --bat-1: #d62828;
+    --bat-2: #f77f00;
+    --bat-3: #fcbf49;
+    --bat-4: #2a9d8f;
+    --bat-5: #118ab2;
+    --bat-6: #3a86ff;
+    --bat-7: #8338ec;
+    --bat-8: #ff006e;
+    --bat-9: #6a994e;
+    --bat-10: #7f5539;
+
+    --zoom-ritmos: 1;
+}
+
+body.dark {
+    --letra: #cccc88;
+}
+
+/* -----------------------------------------------------
+   Notas dentro de la letra
+   ----------------------------------------------------- */
+pre .nota {
+    color: var(--letra);
+    font-weight: normal;
+    font-style: italic;
+}
+
+.aviso-musico {
+    margin-left: 0.6em;
+    font-size: 0.85em;
+    font-style: italic;
+    opacity: 0.75;
+}
+
+/* -----------------------------------------------------
+   Hoja: estructura | notas, línea a línea
+   (el tamaño de letra lo calcula alma.js)
+   ----------------------------------------------------- */
+.hoja {
+    display: none;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--linea-clara);
+}
+
+body[data-musico] .hoja {
+    display: block;
+}
+
+.hoja-columnas {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    column-gap: 16px;
+    margin-bottom: 12px;
+    font-family: monospace;
+    line-height: 1.2;
+    white-space: pre;
+}
+
+.hoja .letra {
+    font-style: italic;
+    color: var(--letra);
+}
+
+/* -----------------------------------------------------
+   Colores de cada ritmo
+   ----------------------------------------------------- */
+.bat-1 {
+    color: var(--bat-1);
+}
+
+.bat-2 {
+    color: var(--bat-2);
+}
+
+.bat-3 {
+    color: var(--bat-3);
+}
+
+.bat-4 {
+    color: var(--bat-4);
+}
+
+.bat-5 {
+    color: var(--bat-5);
+}
+
+.bat-6 {
+    color: var(--bat-6);
+}
+
+.bat-7 {
+    color: var(--bat-7);
+}
+
+.bat-8 {
+    color: var(--bat-8);
+}
+
+.bat-9 {
+    color: var(--bat-9);
+}
+
+.bat-10 {
+    color: var(--bat-10);
+}
+
+.ritmos {
+    display: grid;
+    gap: 0 20px;
+    align-items: center;
+    justify-items: center;
+    margin: auto auto;
+    width: calc(90% * var(--zoom-ritmos));
+}
+
+.ritmos--cortos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: min(90%, 900px);
+}
+
+.ritmos--largos {
+    grid-template-columns: 1fr;
+    max-width: min(70%, 700px);
+}
+
+.ritmo-item {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    gap: 10px;
+
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.nombre-ritmo {
+    font-weight: bold;
+    white-space: nowrap;
+    text-align: right;
+    min-width: 50px;
+}
+
+.ritmo-img {
+    min-width: 0;
+    border: 4px solid;
+    border-radius: 6px;
+    width: calc(90% * var(--zoom-ritmos));
+    height: auto;
+    display: block;
+}
+
+.control-zoom {
+    display: flex;
+    justify-content: center;
+
+    margin: 20px auto;
+}
+
+.control-zoom label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* mismo aspecto que los botones de la canción */
+    padding: 8px 11px;
+    border-radius: 6px;
+    background: var(--bg-listas);
+    font-size: clamp(13px, 1.2vw, 18px);
+}
+
+.control-zoom input {
+    width: min(200px, 40vw);
+}
+
+
+@media (max-width: 768px) {
+    .ritmos {
+        gap: 0 6px;
+    }
+
+    .ritmos--cortos,
+    .ritmos--largos {
+        max-width: 100%;
+    }
+
+    .ritmo-item {
+        gap: 6px;
+        padding: 6px 2px;
+    }
+
+    .nombre-ritmo {
+        min-width: 0;
+        font-size: 0.85rem;
+    }
+
+    .ritmo-img {
+        border-width: 2px;
+    }
+}

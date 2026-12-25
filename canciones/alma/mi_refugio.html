@@ -2,31 +2,93 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Mi refugio</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Mi refugio",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 130
+    },
+    "origen": [
+        {
+            "autor": "ALMA ARA",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/musicos.css" rel="stylesheet" />
+        <link href="../../css/modo-letra.css" rel="stylesheet" />
+        <script src="../../js/modo_letra.js"></script>
     </head>
 
     <body>
         <div class="cancion-header">
-            <h1 class="titulo">Mi refugio</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>130 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma_jml/mi_refugio.html'">JML</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
+                <button onclick="bajarTono()">−</button>
+                <button onclick="subirTono()">+</button>
+                <button onclick="resetTono()">Reset</button>
+                <button onclick="toggleCifrado()">Do → C</button>
             </div>
         </div>
+        <section class="hoja" data-musico="juanjo">
+            <div class="hoja-columnas">
+                <div class="estructura">
+   Estrofa: <span class="bat-2">(R1: 6+6)</span>  |
+Estribillo: <span class="bat-3">(R1-r: 6)</span>  | (x3)
+
+    Puente: <span class="bat-1">(K: 8+8+4+4)</span>
+
+Estribillo: <span class="bat-3">(R1-r: 6)</span>
+    Puente: <span class="bat-4">(R1(H-open): 8)</span>
+Estribillo: <span class="bat-3">(R1-r: 6)</span>
+
+      Solo: <span class="bat-1">(: )</span>
+
+   Estrofa: <span class="bat-1">(K: 6+6)</span>
+Estribillo: <span class="bat-3">(R1-r: 6)</span>
+</div>
+                <div class="notas">
+Probando a ver qué sale
+</div>
+            </div>
+            <div class="ritmos ritmos--cortos">
+                <div class="ritmo-item bat-1">
+                    <span class="nombre-ritmo">K</span><img class="ritmo-img" src="../bat/castilla_k.svg">
+                </div>
+                <div class="ritmo-item bat-2">
+                    <span class="nombre-ritmo">R1</span><img class="ritmo-img" src="../bat/hastasiempre_r1.svg">
+                </div>
+                <div class="ritmo-item bat-3">
+                    <span class="nombre-ritmo">R1-r</span><img class="ritmo-img" src="../bat/hastasiempre_r1r.svg">
+                </div>
+            </div>
+        </section>
         <pre>
-Sim 
+Sim
 Estuve allí y no había nadie más
 La->Sim                           Mim
 Siempre a tu lado, siempre sin dudar
@@ -34,19 +96,21 @@ Siempre a tu lado, siempre sin dudar
 A las maduras y a las duras por tragar
 
 La->Sim
-Sin grandes alardes, ni promesas qué guardar 
-La->Sim                                  Mim
-Y a pesar de todo, mi camino se olvidó                                               Sim
+Sin grandes alardes, ni promesas qué guardar
+La->Sim                                  Mim   Sim
+Y a pesar de todo, mi camino se olvidó
 de aquellos anhelos de ver un mundo mejor
 <span class="estribillo">
-(Sim) Busco algún lugar, donde refugiar,
-(Mim) del acoso y la ansiedad.
+Sim
+Busco algún lugar, donde refugiar,
+Mim
+del acoso y la ansiedad.
 </span>
 La->Sim
 Cuando vino Iván, todo iba a cambiar
 La -> Sol
 Nadie esperaba tanta contrariedad
-Fa#m -> Mim                              Fa#m, 
+Fa#m -> Mim                              Fa#m,
 Nunca vienen solos ni con fácil manual
 La->Sim
 Maldito tu marido por querer disimular
@@ -55,60 +119,102 @@ No era tan difícil si sabes escuchar
 Fa#m -> Mim            Fa#m
 Tienen tanta luz que no se puede apagar
 <span class="estribillo">
-(Sim) Busco algún lugar, ..... (Mim)
+Sim
+Busco algún lugar, donde refugiar,
+Mim
+del acoso y la ansiedad.
 </span>
 La->Sim
 Ahora soy yo quien necesita algo de ti
 La -> Sol
 No puedo aguantar tanto acoso sin partir
-Re                            La              
+Re                            La
 Este Apartheid con doctrina de igualdad
-Mim                                                La               
+Mim                                                La
 Busca algún lugar donde me pueda refugiar
 Re                                    La
 Solo quiero vivir sin jueces al andar
 Mim                                         La
 En la tranquilidad de mi conciencia y vanidad
 <span class="estribillo">
-(Sim) Busco algún lugar, ..... (Mim)
+Sim
+Busco algún lugar, donde refugiar,
+Mim
+del acoso y la ansiedad.
 </span><span class="puente">
 La            Sim    La        Sim
 Siempre fui tu amigo, nunca quise más
-La        Sim        La        Sim
-Andando tú camino,     de aquí para allá
-Re         La    Sol            La
-Pero siempre vi fútil tanta crisis y ansiedad
+La        Sim   La        Sim
+Andando tu camino de aquí para allá
+Re                  La    Sol            La
+Pero siempre, siempre vi fútil tanta crisis y ansiedad
 Re        La    Sol            La
-Cancelando la esperanza y la fe en la humanidad 
-Re                La
-Quiero vivir        en libertad
-Mim                Sol    ->La    ->Re
-…y disfrutar…        nuestra diversidad 
+Cancelando la esperanza y la fe en la humanidad
+Re         La
+Quiero vivir en libertad
+Mim       Sol    ->La    ->Re
+y disfrutar nuestra diversidad
 </span><span class="estribillo">
-(Sim) Busco algún lugar, .... (Mim)
+Sim
+Busco algún lugar, donde refugiar,
+Mim
+del acoso y la ansiedad.
 </span><span class="puente">
-La                   Sim             
-Hoy tienen muertos, …   Error fatal,  Buscan motivo,  …. al qué culpar.
+La                   Sim
+Hoy tienen muertos, error fatal,
+buscan motivo al qué culpar.
 </span><span class="estribillo">
-La->Sim (solo guitarra y dulzaina)   Busco algún lugar, ….    
+<span class="musicos">La->Sim (solo guitarra y dulzaina)</span>
+Busco algún lugar, donde refugiar,
+del acoso y la ansiedad.
 </span><span class="solo">
-(Sim-Mim-Sim-La-Sim-La-Sim-Sol-La-Sim-Re-La-Sim-Sol-La-Sim- Re-La-Sim-Sol-La-Sim) ... Sim (bombo)
+<span class="musicos">(Sim-Mim-Sim-La-Sim-La-Sim-Sol-La-Sim-Re-La-Sim-Sol-</span>
+<span class="musicos">La-Sim- Re-La-Sim-Sol-La-Sim) ... Sim (bombo)</span>
 </span>
-Como puedes ver siempre quise un hogar 
+Como puedes ver siempre quise un hogar
 Como casi todos y un mundo que habitar
 Donde poder     amar en libertad
 No manipules, tan solo digo amar
 Ni más ni menos, siempre digo amar
 al más pequeño, al que nadie acogerá
 <span class="estribillo">
-(Sim) Busco algún lugar, ...  (Mim) ..
+Sim
+Busco algún lugar, donde refugiar,
+Mim
+del acoso y la ansiedad.
 </span><span class="solo">
-(Sim-La,La#,Sim)  Solo Dulzainas, y Final.
+<span class="musicos">(Sim-La,La#,Sim)  Solo Dulzainas, y Final.</span>
 </span>
 </pre>
-
+        <div class="youtube" data-md-list="enlaces.youtube">
+            <a aria-label="Escuchar esta canción" class="youtube-button" data-md="tipo" data-md-href="url" target="_blank" title="Escuchar esta canción">
+            </a>
+        </div>
+        <table class="cancion-info">
+            <tbody data-md-list="origen">
+                <tr>
+                    <th>Autor</th>
+                    <td data-md="autor"></td>
+                </tr>
+                <tr>
+                    <th>Álbum</th>
+                    <td data-md="album"></td>
+                </tr>
+                <tr>
+                    <th>Nº</th>
+                    <td data-md="num"></td>
+                </tr>
+                <tr>
+                    <th>Año</th>
+                    <td data-md="año"></td>
+                </tr>
+            </tbody>
+        </table>
     </body>
+    <script src="../../js/acordes.js"></script>
+    <script src="../../js/musicos.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
-
+    <script src="../../js/metadata.js"></script>
+    <script src="../../js/alma.js"></script>
 </html>

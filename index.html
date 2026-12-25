@@ -3,14 +3,25 @@
 
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>ALMA ARA</title>
         <link rel="stylesheet" href="css/colores.css">
         <link rel="stylesheet" href="css/estilo.css">
         <link rel="stylesheet" href="css/estilo-texto.css">
+        <link rel="stylesheet" href="css/estilo-alma.css">
     </head>
 
     <body>
+
+        <header id="barra-superior">
+            <div id="lateral-controles">
+                <button id="btn-theme" title="Cambiar tema claro/oscuro" aria-label="Cambiar tema claro/oscuro">🌙</button>
+                <button id="btn-menu" title="Índice de secciones" aria-label="Índice de secciones">☰</button>
+                <button id="btn-acordes" title="Cantar o tocar" aria-label="Cantar o tocar">🎤</button>
+                <button id="btn-instrumento" class="btn-letra" title="¿Quién eres?" aria-label="¿Quién eres?">👥</button>
+                <button onclick="window.location.href='jml.html'" title="Batería (JML)" aria-label="Batería (JML)">🥁</button>
+            </div>
+        </header>
         <div id="barra-fija">
             <h1>ALMA ARA</h1>
 
@@ -23,56 +34,62 @@
                 </select>
                 <input type="text" id="buscador" placeholder="Buscar canción...">
             </div>
-            <ul class="lista">
-                <li><a href="jml.html">JML</a></li>
-            </ul>
+
+            <label><input type="checkbox" id="showAlbum">Álbum</label>
+            <label><input type="checkbox" id="showAutor">Autor</label>
         </div>
 
-        <button id="btn-menu">☰</button>
         <div id="secciones-lateral">
             <a href="#alma" class="btn-indice">ALMA ARA</a>
             <a href="#vers" class="btn-indice">Versiones</a>
         </div>
 
-        <button id="btn-theme">🌙</button>
+        <!-- Las opciones (General, Laura, Mariano…) las pone js/musicos.js -->
+        <div id="instrumento-lateral" role="group" aria-label="¿Quién eres?">
+            <p class="menu-titulo">¿Quién eres?</p>
+        </div>
 
-        <h2 id="alma">Canciones</h2>
+        <span class="ancla-seccion" id="alma" aria-hidden="true"></span>
+        <h2>Canciones</h2>
         <ul class="lista">
-            <li><a href="canciones/alma/a_donde_lo_huido.html">A dónde lo huido</a></li>
-            <li><a href="canciones/alma/cantiga.html">Cantiga</a></li>
-            <li><a href="canciones/alma/castilla.html">Castilla</a></li>
-            <li><a href="canciones/alma/edicto_xxi.html">Edicto XXI</a></li>
-            <li><a href="canciones/alma/hilo_de_ariadna.html">El hilo de Ariadna</a></li>
-            <li><a href="canciones/alma/hasta_siempre.html">Hasta siempre</a></li>
-            <li><a href="canciones/alma/jimena.html">Jimena</a></li>
-            <li><a href="canciones/alma/lagarto_lagarto.html">Lagarto, lagarto</a></li>
-            <li><a href="canciones/alma/melon_de_agua.html">Melón de agua</a></li>
-            <li><a href="canciones/alma/mi_refugio.html">Mi refugio</a></li>
-            <li><a href="canciones/alma/siempre_por_ti.html">Siempre por ti</a></li>
-            <li><a href="canciones/alma/sin_ti.html">Sin ti</a></li>
-            <li><a href="canciones/alma/tabernarios.html">Tabernarios</a></li>
-            <li><a href="canciones/alma/tragaluz.html">Tragaluz</a></li>
-            <li><a href="canciones/alma/tu_navidad.html">Tu Navidad</a></li>
-            <li><a href="canciones/alma/vuela.html">Vuela</a></li>
-            <li><a href="canciones/alma/vuelve_a_danzar.html">Vuelve a danzar</a></li>
+            <li data-author="Manu Llorente"><a href="canciones/alma/a_donde_lo_huido.html">A dónde lo huido</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/cantiga.html">Cantiga</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/castilla.html">Castilla</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/edicto_xxi.html">Edicto XXI</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/hilo_de_ariadna.html">El hilo de Ariadna</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/hasta_siempre.html">Hasta siempre</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/jimena.html">Jimena</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/lagarto_lagarto.html">Lagarto, lagarto</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/melon_de_agua.html">Melón de agua</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/mi_refugio.html">Mi refugio</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/siempre_por_ti.html">Siempre por ti</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/sin_ti.html">Sin ti</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/tabernarios.html">Tabernarios</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/tragaluz.html">Tragaluz</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/tu_navidad.html">Tu Navidad</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/vuela.html">Vuela</a></li>
+            <li data-author="ALMA ARA"><a href="canciones/alma/vuelve_a_danzar.html">Vuelve a danzar</a></li>
         </ul>
 
-        <h2 id="vers">Versiones</h2>
+        <span class="ancla-seccion" id="vers" aria-hidden="true"></span>
+        <h2>Versiones</h2>
         <ul class="lista">
-            <li><a href="canciones/versiones/baila_morena.html">Baila, morena</a></li>
-            <li><a href="canciones/versiones/handle_with_care.html">Handle with care</a></li>
-            <li><a href="canciones/versiones/lady_madrid.html">Lady Madrid</a></li>
-            <li><a href="canciones/versiones/marta_sebas_guille_y_los_demas.html">Marta, Sebas, Guille y los demás</a></li>
-            <li><a href="canciones/versiones/mr_tambourine_man.html">Mr. Tambourine man</a></li>
-            <li><a href="canciones/versiones/retales_de_una_vida.html">Retales de una vida</a></li>
-            <li><a href="canciones/versiones/un_velero_llamado_libertad.html">Un velero llamado libertad</a></li>
+            <li data-author="Zucchero"><a href="canciones/versiones/baila_morena.html">Baila, morena</a></li>
+            <li data-author="Traveling Wilburys"><a href="canciones/versiones/handle_with_care.html">Handle with care</a></li>
+            <li data-author="Pereza" data-album="Aviones"><a href="canciones/versiones/lady_madrid.html">Lady Madrid</a></li>
+            <li data-author="Amaral" data-album="Pájaros en la cabeza"><a href="canciones/versiones/marta_sebas_guille_y_los_demas.html">Marta, Sebas, Guille y los demás</a></li>
+            <li data-author="Bob Dylan"><a href="canciones/versiones/mr_tambourine_man.html">Mr. Tambourine man</a></li>
+            <li data-author="Celtas Cortos"><a href="canciones/versiones/retales_de_una_vida.html">Retales de una vida</a></li>
+            <li data-author="José Luis Perales"><a href="canciones/versiones/un_velero_llamado_libertad.html">Un velero llamado libertad</a></li>
         </ul>
 
         <h2 style="display:none"></h2>
 
         <script src="js/buscador.js"></script>
+        <script src="js/musicos.js"></script>
         <script src="js/barra_lateral.js"></script>
         <script src="js/cambiar_tema.js"></script>
         <script src="js/mostrar.js"></script>
+        <script src="js/alma.js"></script>
     </body>
 </html>

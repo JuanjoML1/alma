@@ -2,85 +2,256 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>Hasta siempre</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "Hasta siempre",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 130
+    },
+    "origen": [
+        {
+            "autor": "ALMA ARA",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/musicos.css" rel="stylesheet" />
+        <link href="../../css/modo-letra.css" rel="stylesheet" />
+        <script src="../../js/modo_letra.js"></script>
     </head>
 
     <body>
         <div class="cancion-header">
-            <h1 class="titulo">Hasta siempre</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>130 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma_jml/hasta_siempre.html'">JML</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
-                <button id="back-button" onclick="window.location.href='../../index.html'">← Volver</button>
+                <button onclick="bajarTono()">−</button>
+                <button onclick="subirTono()">+</button>
+                <button onclick="resetTono()">Reset</button>
+                <button onclick="toggleCifrado()">Do → C</button>
             </div>
         </div>
+        <section class="hoja" data-musico="juanjo">
+            <div class="hoja-columnas">
+                <div class="estructura">
+     Intro: <span class="bat-1">(R1: 3)</span><span class="bat-8">(+2T: 1)</span>      |
+            <span class="bat-1">(R1: 3)</span><span class="bat-2">(+T(4): 1)</span>    |
+   Estrofa: <span class="bat-1">(R1: 3)</span><span class="bat-2">(+T(4): 1)</span>    | (x2)
+            <span class="bat-1">(R1: 3)</span><span class="bat-8">(+2T: 1)</span>      |
+Estribillo: <span class="bat-3">(E1: 3)</span><span class="bat-4">(E1-t: 1)</span>(x2) |
+            <span class="bat-3">(E1: 1)</span><span class="bat-5">(E1-t2: 1)</span>    |
+
+     Intro: <span class="bat-1">(R1: 3)</span><span class="bat-8">(+2T: 1)</span>
+            <span class="bat-1">(R1: 3)</span><span class="bat-2">(+T(4): 1)</span>
+   Estrofa: <span class="bat-1">(R1: 3)</span><span class="bat-2">(+T(4): 1)</span>
+            <span class="bat-1">(R1: 3)</span><span class="bat-8">(+2T: 1)</span>
+Estribillo: <span class="bat-3">(E1: 3)</span><span class="bat-4">(E1-t: 1)</span>(x2)
+
+    Puente: <span class="bat-1">(R1: 3)</span><span class="bat-2">(+T(4): 1)</span>
+            <span class="bat-1">(R1: 4)</span>
+     Break: <span class="bat-6">(Br1: 1)</span><span class="bat-7">(Br2: 1)</span>
+
+      Solo: <span class="bat-1">(R1: 3)</span><span class="bat-2">(+2T: 1)</span>(x2)
+
+     Final: <span class="bat-10">(Platos)</span>
+</div>
+                <div class="notas">
+
+
+1: <span class="letra">Hoy he vuelto a hablar</span>
+2: <span class="letra">Recuerdos e imágenes</span>
+1: <span class="letra">Hoy he visto algo nacer</span>
+2: <span class="letra">Sus letras compartirán</span>
+
+
+
+<span class="letra">Se empeña en amanecer</span>
+
+<span class="letra">Sus ojos solían ver</span>
+
+<span class="letra">No sé muy bien qué hago aquí</span>
+
+
+
+
+
+<span class="letra">Volveremos a cantar</span>
+</div>
+            </div>
+            <div class="ritmos ritmos--cortos">
+                <div class="ritmo-item bat-1">
+                    <span class="nombre-ritmo">R1</span><img class="ritmo-img" src="../bat/hastasiempre_r1.svg">
+                </div>
+                <div class="ritmo-item bat-3">
+                    <span class="nombre-ritmo">E1</span><img class="ritmo-img" src="../bat/hastasiempre_e1.svg">
+                </div>
+                <div class="ritmo-item bat-9">
+                    <span class="nombre-ritmo">+T(3)</span><img class="ritmo-img" src="../bat/hastasiempre_t3.svg">
+                </div>
+                <div class="ritmo-item bat-2">
+                    <span class="nombre-ritmo">+T(4)</span><img class="ritmo-img" src="../bat/hastasiempre_t.svg">
+                </div>
+                <div class="ritmo-item bat-8">
+                    <span class="nombre-ritmo">+2T</span><img class="ritmo-img" src="../bat/hastasiempre_t2.svg">
+                </div>
+                <div class="ritmo-item bat-4">
+                    <span class="nombre-ritmo">E1-t</span><img class="ritmo-img" src="../bat/hastasiempre_e1t.svg">
+                </div>
+                <div class="ritmo-item bat-5">
+                    <span class="nombre-ritmo">E1-t2</span><img class="ritmo-img" src="../bat/hastasiempre_e1t2.svg">
+                </div>
+            </div>
+            <div class="ritmos ritmos--largos">
+                <div class="ritmo-item bat-6">
+                    <span class="nombre-ritmo">Br1</span><img class="ritmo-img" src="../bat/hastasiempre_br1.svg">
+                </div>
+                <div class="ritmo-item bat-7">
+                    <span class="nombre-ritmo">Br2</span><img class="ritmo-img" src="../bat/hastasiempre_br2.svg">
+                </div>
+            </div>
+        </section>
         <pre>
 <span class="solo">
+<span class="nota juanjo">Intro: <span class="bat-1">(R1: 3)</span><span class="bat-8">(+2T: 1)</span> + <span class="bat-1">(R1: 3)</span><span class="bat-2">(+T(4): 1)</span></span>
 (Si, La, Mi)
 </span>
+<span class="nota juanjo"><span class="bat-1">(R1: 3)</span></span>
 (Si, La, Mi)
-Hoy he vuelto a hablar con él,
-no es un día más.
-En su templo, en su taller,
-puedes encontrar<span class="estribillo">
+<span class="bat-1">Hoy he vuelto a hablar con él,</span>
+<span class="nota juanjo">             <span class="bat-2">(+T(4): 1)</span></span>
+<span class="bat-1">no es un día</span> <span class="bat-2">más.</span>
+<span class="nota juanjo"><span class="bat-1">(R1: 3)</span></span>
+<span class="bat-1">En su templo, en su taller,</span>
+<span class="nota juanjo">            <span class="bat-8">(+2T: 1)</span></span>
+<span class="bat-1">puedes encon</span><span class="bat-8">trar</span>
+<span class="estribillo">
+<span class="nota juanjo"><span class="bat-3">(E1: 3)</span></span>
 (La, Si, Mi, Do#m)
-recuerdos e imágenes,
-el viejo desván,
-de alguien que supo ser
-un alma inmortal,
-su alma inmortal.
+<span class="bat-3">recuerdos e imágenes,</span>
+<span class="nota juanjo">            <span class="bat-4">(E1-t: 1)</span></span>
+<span class="bat-3">el viejo des</span><span class="bat-4">ván,</span>
+<span class="nota juanjo"><span class="bat-3">(E1: 3)</span></span>
+<span class="bat-3">de alguien que supo ser</span>
+<span class="nota juanjo">             <span class="bat-4">(E1-t: 1)</span></span>
+<span class="bat-3">un alma inmor</span><span class="bat-4">tal,</span>
+<span class="nota juanjo"><span class="bat-3">(E1: 1)</span>      <span class="bat-5">(E1-t2: 1)</span></span>
+<span class="bat-3">su alma inmor</span><span class="bat-5">tal.</span>
 </span><span class="solo">
+<span class="nota juanjo">Intro: <span class="bat-1">(R1: 3)</span><span class="bat-8">(+2T: 1)</span> + <span class="bat-1">(R1: 3)</span><span class="bat-2">(+T(4): 1)</span></span>
 (Si, La, Mi)
 </span>
+<span class="nota juanjo"><span class="bat-1">(R1: 3)</span></span>
 (Si, La, Mi)
-Hoy he visto algo nacer
-desde el corazón,
-sobre un trozo de papel:
-es una canción.<span class="estribillo">
+<span class="bat-1">Hoy he visto algo nacer</span>
+<span class="nota juanjo">             <span class="bat-2">(+T(4): 1)</span></span>
+<span class="bat-1">desde el cora</span><span class="bat-2">zón,</span>
+<span class="nota juanjo"><span class="bat-1">(R1: 3)</span></span>
+<span class="bat-1">sobre un trozo de papel:</span>
+<span class="nota juanjo">          <span class="bat-8">(+2T: 1)</span></span>
+<span class="bat-1">es una can</span><span class="bat-8">ción.</span>
+<span class="estribillo">
+<span class="nota juanjo"><span class="bat-3">(E1: 3)</span></span>
 (La, Si, Mi, Do#m)
-Sus letras compartirán
-su vida y labor,
-las sombras y eterna voz
-de un alma inmortal,
-su alma inmortal.
+<span class="bat-3">Sus letras compartirán</span>
+<span class="nota juanjo">            <span class="bat-4">(E1-t: 1)</span></span>
+<span class="bat-3">su vida y la</span><span class="bat-4">bor,</span>
+<span class="nota juanjo"><span class="bat-3">(E1: 3)</span></span>
+<span class="bat-3">las sombras y eterna voz</span>
+<span class="nota juanjo">                <span class="bat-4">(E1-t: 1)</span></span>
+<span class="bat-3">de un alma inmor</span><span class="bat-4">tal,</span>
+<span class="nota juanjo"><span class="bat-3">(E1: 1)</span>      <span class="bat-5">(E1-t2: 1)</span></span>
+<span class="bat-3">su alma inmor</span><span class="bat-5">tal.</span>
 </span><span class="solo">
+<span class="nota juanjo">Intro: <span class="bat-1">(R1: 3)</span><span class="bat-8">(+2T: 1)</span> + <span class="bat-1">(R1: 3)</span><span class="bat-2">(+T(4): 1)</span></span>
 (Si, La, Mi)
 </span>
+<span class="nota juanjo"><span class="bat-1">(R1: 3)</span></span>
 (Si, La, Mi)
-Se empeña en amanecer,
-es un día más.
-Aprende a vivir sin él
-y a volver a andar.<span class="estribillo">
+<span class="bat-1">Se empeña en amanecer,</span>
+<span class="nota juanjo">          <span class="bat-2">(+T(4): 1)</span></span>
+<span class="bat-1">es un día</span> <span class="bat-2">más.</span>
+<span class="nota juanjo"><span class="bat-1">(R1: 3)</span></span>
+<span class="bat-1">Aprende a vivir sin él</span>
+<span class="nota juanjo">               <span class="bat-8">(+2T: 1)</span></span>
+<span class="bat-1">y a volver a an</span><span class="bat-8">dar.</span>
+<span class="estribillo">
+<span class="nota juanjo"><span class="bat-3">(E1: 3)</span></span>
 (La, Si, Mi, Do#m)
-Sus ojos solían ver
-a un hombre sin más,
-y el brillo tras el cristal
-de un alma inmortal.
+<span class="bat-3">Sus ojos solían ver</span>
+<span class="nota juanjo">            <span class="bat-4">(E1-t: 1)</span></span>
+<span class="bat-3">a un hombre sin</span> <span class="bat-4">más,</span>
+<span class="nota juanjo"><span class="bat-3">(E1: 3)</span></span>
+<span class="bat-3">y el brillo tras el cristal</span>
+<span class="nota juanjo">                <span class="bat-4">(E1-t: 1)</span></span>
+<span class="bat-3">de un alma inmor</span><span class="bat-4">tal.</span>
 </span><span class="puente">
+<span class="nota juanjo"><span class="bat-1">(R1: 3)</span>                               <span class="bat-2">(+T(4): 1)</span></span>
 (Fa#m, Sol#m, La, Si)
-No sé muy bien qué hago aquí. Tal vez ya no estás. 
-Gracias por dejarme ver a un hombre esencial.
+<span class="bat-1">No sé muy bien qué hago aquí. Tal vez</span> <span class="bat-2">ya no estás.</span>
+<span class="nota juanjo"><span class="bat-1">(R1: 4)</span></span>
+<span class="bat-1">Gracias por dejarme ver a un hombre esencial.</span>
 </span><span class="solo">
+<span class="nota juanjo">Puente: <span class="bat-6">(Br1: 1)</span><span class="bat-7">(Br2: 1)</span></span>
+<span class="nota juanjo">Solo: <span class="bat-1">(R1: 3)</span><span class="bat-2">(+2T: 1)</span>(x2)</span>
 (Si, La, Mi)
 </span><span class="puente">
+<span class="nota juanjo"><span class="bat-10">(Platos)</span></span>
 Volveremos a cantar por la libertad,
 por ellos por ella y él, tu pueblo y ciudad.
 </span>
 </pre>
-
+        <div class="youtube" data-md-list="enlaces.youtube">
+            <a aria-label="Escuchar esta canción" class="youtube-button" data-md="tipo" data-md-href="url" target="_blank" title="Escuchar esta canción">
+            </a>
+        </div>
+        <table class="cancion-info">
+            <tbody data-md-list="origen">
+                <tr>
+                    <th>Autor</th>
+                    <td data-md="autor"></td>
+                </tr>
+                <tr>
+                    <th>Álbum</th>
+                    <td data-md="album"></td>
+                </tr>
+                <tr>
+                    <th>Nº</th>
+                    <td data-md="num"></td>
+                </tr>
+                <tr>
+                    <th>Año</th>
+                    <td data-md="año"></td>
+                </tr>
+            </tbody>
+        </table>
     </body>
+    <script src="../../js/acordes.js"></script>
+    <script src="../../js/musicos.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
-
+    <script src="../../js/metadata.js"></script>
+    <script src="../../js/alma.js"></script>
 </html>

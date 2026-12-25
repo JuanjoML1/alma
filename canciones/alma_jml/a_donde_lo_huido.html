@@ -2,25 +2,51 @@
 <html lang="es">
 
     <head>
-        <meta charset="UTF-8">
-        <title>A dónde lo huido</title>
-        <link rel="stylesheet" href="../../css/colores.css">
-        <link rel="stylesheet" href="../../css/estilo.css">
-        <link rel="stylesheet" href="../../css/estilo-texto.css">
-        <link rel="stylesheet" href="../../css/estilo-bat.css">
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <title data-md="titulo"></title>
+        <script id="alma-metadata" type="application/json">
+{
+    "metadata_version": 2,
+    "titulo": "A dónde lo huido",
+    "musica": {
+        "tono": "",
+        "cejilla": "",
+        "bpm": 125
+    },
+    "origen": [
+        {
+            "autor": "Manu Llorente",
+            "album": null,
+            "num": null,
+            "año": null
+        }
+    ],
+    "enlaces": {
+        "youtube": []
+    }
+}
+</script>
+        <link href="../../css/colores.css" rel="stylesheet" />
+        <link href="../../css/estilo.css" rel="stylesheet" />
+        <link href="../../css/estilo-texto.css" rel="stylesheet" />
+        <link href="../../css/estilo-alma.css" rel="stylesheet" />
+        <link href="../../css/estilo-bat.css" rel="stylesheet" />
     </head>
 
-    <body>
+    <body data-indice="jml.html">
         <div class="cancion-header">
-            <h1 class="titulo">A dónde lo huido (Manu Llorente)</h1>
+            <h1 class="titulo" data-md="titulo"></h1>
             <div class="tono">
-                <span>125 bpm</span>
+                <span data-md="musica.tono"></span>
+                <span data-md="musica.cejilla"></span>
+                <span class="bpm" data-md="musica.bpm"></span>
             </div>
         </div>
         <div id="main-controls">
             <button id="back-button" onclick="window.location.href='../../jml.html'">← Volver</button>
             <div id="controls-container">
-                <button id="back-button" onclick="window.location.href='../alma/a_donde_lo_huido.html'">Volver</button>
+                <button onclick="window.location.href='../alma/a_donde_lo_huido.html'" title="Letra y acordes" aria-label="Letra y acordes">🎸</button>
             </div>
         </div>
         <div class="control-zoom">
@@ -54,7 +80,7 @@ Estribillo: <span class="bat-4">(R1-r: 8+3)</span><span class="bat-5">(Br1: 1)</
 Estribillo: <span class="bat-4">(R1-r: 8+8)</span><span class="bat-2">(T(4): 1)</span>
             <span class="bat-4">(R1-r: 7)</span><span class="bat-5">(Br1: 1)</span>
 
-      Solo: 
+      Solo:
             </pre>
             <pre class="bateria-notas">
 Probando a ver qué sale
@@ -116,10 +142,11 @@ de esa vida malgastada.</span>
 <span class="solo">(: )
 Solo</span>
 </pre>
-
     </body>
+    <script src="../../js/acordes.js"></script>
     <script src="../../js/transponer.js"></script>
     <script src="../../js/cambiar_tema.js"></script>
+    <script src="../../js/metadata.js"></script>
     <script src="../../js/zoom.js"></script>
-
+    <script src="../../js/alma.js"></script>
 </html>
